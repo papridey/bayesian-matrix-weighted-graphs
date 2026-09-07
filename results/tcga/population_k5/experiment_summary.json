@@ -1,0 +1,49 @@
+{
+  "airm_scalar_formula": "abs(log(w_ER+ / w_ER-))",
+  "build": "Experiment_C_r1_scalar_K5_ER_v1",
+  "clinical_loaded_after_maps_frozen": true,
+  "clinical_metadata": {
+    "clinical_path": "/Users/papridey/Documents/UCSC/ICLR_2027/gene_module_posterior_geometry/data/cache/TCGA.BRCA.BRCA_clinicalMatrix",
+    "clinical_sha256": "39eb3be0fb86e6a577bd2cc01502a7fa5a271e1e1cba294e9dc644ad99580d7f",
+    "counts": {
+      "ER-negative": 179,
+      "ER-positive": 601,
+      "None": 317
+    },
+    "er_feature": "ER_Status_nature2012",
+    "orientation": "samples_by_rows"
+  },
+  "diagnostics_pass_both": true,
+  "edge_map_directory": "/Users/papridey/Documents/UCSC/ICLR_2027/gene_module_posterior_geometry/results/experiment_C/scalar_edge_maps",
+  "er_negative_n": 179,
+  "er_positive_n": 601,
+  "full_primary_cohort_n": 1097,
+  "interpretation": "Associational; not causal gene-regulation inference.",
+  "mcmc": {
+    "burn_in": 2000,
+    "comparison_draws": 4000,
+    "min_ess_threshold": 800.0,
+    "n_chains": 4,
+    "nu": 3.0,
+    "pilot_attempts": 9,
+    "pilot_burn": 140,
+    "pilot_retained": 100,
+    "pilot_target_high": 0.8,
+    "pilot_target_low": 0.45,
+    "profile": "paper",
+    "psi_scale": 0.3333333333333333,
+    "reference_n": 1097,
+    "reference_step": 0.0015,
+    "retained": 6000,
+    "rhat_threshold": 1.03,
+    "rho": 0.5,
+    "seed": 810001,
+    "step_max": 0.02,
+    "step_min": 0.0001,
+    "thin": 5
+  },
+  "model": "one label-blind CCA coordinate per module pair; positive scalar edge weight",
+  "profile": "paper",
+  "scalar_edge_maps_hash": "a905e75316b7c1e2152091ac04620c03080673c3346a51aef21b821da57d02c7",
+  "signed_deformation_formula": "eta=log(w_ER+ / w_ER-)"
+}

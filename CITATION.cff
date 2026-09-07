@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the accompanying paper."
+title: "Bayesian Matrix-Valued Graphs"
+type: software
+authors:
+  - family-names: "Dey"
+    given-names: "Papri"
+
+repository-code: "https://github.com/<YOUR_GITHUB_USERNAME>/bayesian-matrix-valued-graphs"
+
+license: MIT
+version: "0.1.0"
+date-released: "2026-09-06"
+
+preferred-citation:
+  type: article
+  authors:
+    - family-names: "Dey"
+      given-names: "Papri"
+  title: "Bayesian Matrix-Valued Graphs for Learning Context-Dependent Multivariate Relationships"
+  year: 2026

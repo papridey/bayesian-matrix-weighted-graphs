@@ -1,0 +1,104 @@
+# macOS
+.DS_Store
+**/.DS_Store
+.AppleDouble
+.LSOverride
+
+# Python
+__pycache__/
+**/__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Jupyter
+.ipynb_checkpoints/
+**/.ipynb_checkpoints/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# IDE / editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Python packaging / testing
+build/
+dist/
+*.egg-info/
+.eggs/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Logs
+*.log
+
+# Local caches
+cache/
+data/cache/
+**/cache/
+
+# Development-only experiment outputs
+**/pilot/
+**/smoke/
+
+# Large posterior / serialized arrays
+*.npy
+*.npz
+*.pkl
+*.pickle
+*.joblib
+
+# Keep the exact frozen TCGA edge maps
+!results/tcga/edge_maps/scalar_edge_maps.npz
+
+# Controlled-study condition-level posterior outputs
+results/controlled_change/structural_resolution/seed_*/
+
+# PSV15 intermediate files
+results/controlled_change/native_competitor_comparison/**/PSV15_inputs/
+results/controlled_change/native_competitor_comparison/**/PSV15_multiGGM/cases/
+
+# R / MATLAB intermediate binary objects
+*.rds
+*.RData
+*.Rhistory
+*.mat
+
+# Temporary outputs
+tmp/
+temp/
+scratch/
+
+# LaTeX build products
+*.aux
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.out
+*.synctex.gz
+*.toc
+
+# Local/environment secrets
+.env
+.env.*
+
+# R session/editor metadata
+.Rapp.history
+**/.Rapp.history
+.Rproj.user/
+
+# R session/editor metadata
+.Rapp.history
+**/.Rapp.history
+.Rproj.user/
+
+# Editable/serialized figure objects
+*.fig

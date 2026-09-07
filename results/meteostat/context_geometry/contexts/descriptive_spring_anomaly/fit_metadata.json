@@ -1,0 +1,56 @@
+{
+  "profile": "paper",
+  "context": "descriptive_spring_anomaly",
+  "scope": "full-year descriptive",
+  "interpretation": "all spring de-diurnalized fields; not prospective",
+  "n_fields": 736,
+  "data_hash": "6bd69ab3f8cddb43c924f415a8f92381b14057d116e9032bf1fc1550c18cb803",
+  "rho": 1.0,
+  "nu": 6.0,
+  "psi_scale": 0.16666666666666666,
+  "n_chains": 4,
+  "burn_in": 2000,
+  "retained": 4000,
+  "thin": 5,
+  "selected_step": 0.002173913043478261,
+  "saved_draws": 5000,
+  "diagnostics": {
+    "max_rank_split_rhat": 1.0006292764215206,
+    "min_ess": 2551.9166968805384,
+    "min_acceptance": 0.62475,
+    "max_acceptance": 0.6308,
+    "mean_acceptance": 0.6282875,
+    "max_numerical_failure_rate": 0.0,
+    "passed": true,
+    "production_acceptance_by_chain": [
+      0.62475,
+      0.6308,
+      0.62705,
+      0.63055
+    ],
+    "burn_acceptance_by_chain": [
+      0.633,
+      0.638,
+      0.653,
+      0.6275
+    ],
+    "runtime_sec_by_chain": [
+      45.99952066701371,
+      45.854824832989834,
+      48.4795013749972,
+      45.507669124985114
+    ],
+    "pilot_attempts": [
+      {
+        "attempt": 1,
+        "step_size": 0.002173913043478261,
+        "acceptance": [
+          0.7666666666666667,
+          0.6333333333333333
+        ],
+        "mean_acceptance": 0.7,
+        "maximum_failure_rate": 0.0
+      }
+    ]
+  }
+}

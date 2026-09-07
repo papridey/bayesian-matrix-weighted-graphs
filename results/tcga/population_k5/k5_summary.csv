@@ -1,0 +1,2 @@
+contrast,n_er_negative,n_er_positive,edge_count,edge_dimension,mean_edge_airm,median_edge_airm,largest_edge,largest_edge_airm,negative_diagnostics_pass,positive_diagnostics_pass
+ER-negative--ER-positive,179,601,10,1,0.5368156755324955,0.3350268912081978,Structural/EMT--Signalling,1.6248989047364852,True,True

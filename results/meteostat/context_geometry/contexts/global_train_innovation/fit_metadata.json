@@ -1,0 +1,56 @@
+{
+  "profile": "paper",
+  "context": "global_train_innovation",
+  "scope": "training-only",
+  "interpretation": "12-hour persistence-innovation geometry",
+  "n_fields": 1741,
+  "data_hash": "8c695e67d4d8f707fa85b00c26c1be5965797cf1f93f7d8f6d8425ba5423c251",
+  "rho": 1.0,
+  "nu": 6.0,
+  "psi_scale": 0.16666666666666666,
+  "n_chains": 4,
+  "burn_in": 2000,
+  "retained": 4000,
+  "thin": 5,
+  "selected_step": 0.0009190120620333142,
+  "saved_draws": 5000,
+  "diagnostics": {
+    "max_rank_split_rhat": 1.0023883382799388,
+    "min_ess": 1846.893140298706,
+    "min_acceptance": 0.6546,
+    "max_acceptance": 0.6649,
+    "mean_acceptance": 0.6617124999999999,
+    "max_numerical_failure_rate": 0.0,
+    "passed": true,
+    "production_acceptance_by_chain": [
+      0.6546,
+      0.6649,
+      0.66355,
+      0.6638
+    ],
+    "burn_acceptance_by_chain": [
+      0.663,
+      0.669,
+      0.6585,
+      0.6365
+    ],
+    "runtime_sec_by_chain": [
+      47.67172983393539,
+      45.458906999905594,
+      46.60825008305255,
+      45.768248208099976
+    ],
+    "pilot_attempts": [
+      {
+        "attempt": 1,
+        "step_size": 0.0009190120620333142,
+        "acceptance": [
+          0.6,
+          0.65
+        ],
+        "mean_acceptance": 0.625,
+        "maximum_failure_rate": 0.0
+      }
+    ]
+  }
+}

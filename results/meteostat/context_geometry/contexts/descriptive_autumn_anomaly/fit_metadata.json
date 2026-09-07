@@ -1,0 +1,56 @@
+{
+  "profile": "paper",
+  "context": "descriptive_autumn_anomaly",
+  "scope": "full-year descriptive",
+  "interpretation": "all autumn de-diurnalized fields; not prospective",
+  "n_fields": 728,
+  "data_hash": "c85e70a1c4d217be73c1083e80e2935483b3d8db2f6fb6a94b88e177d7324764",
+  "rho": 1.0,
+  "nu": 6.0,
+  "psi_scale": 0.16666666666666666,
+  "n_chains": 4,
+  "burn_in": 2000,
+  "retained": 4000,
+  "thin": 5,
+  "selected_step": 0.002197802197802198,
+  "saved_draws": 5000,
+  "diagnostics": {
+    "max_rank_split_rhat": 1.0021081716165416,
+    "min_ess": 2197.2536850725137,
+    "min_acceptance": 0.63005,
+    "max_acceptance": 0.6367,
+    "mean_acceptance": 0.6334500000000001,
+    "max_numerical_failure_rate": 0.0,
+    "passed": true,
+    "production_acceptance_by_chain": [
+      0.6323,
+      0.63475,
+      0.6367,
+      0.63005
+    ],
+    "burn_acceptance_by_chain": [
+      0.614,
+      0.65,
+      0.633,
+      0.652
+    ],
+    "runtime_sec_by_chain": [
+      49.36318183306139,
+      50.021268417011015,
+      45.011937082977965,
+      45.420426374999806
+    ],
+    "pilot_attempts": [
+      {
+        "attempt": 1,
+        "step_size": 0.002197802197802198,
+        "acceptance": [
+          0.6333333333333333,
+          0.625
+        ],
+        "mean_acceptance": 0.6291666666666667,
+        "maximum_failure_rate": 0.0
+      }
+    ]
+  }
+}

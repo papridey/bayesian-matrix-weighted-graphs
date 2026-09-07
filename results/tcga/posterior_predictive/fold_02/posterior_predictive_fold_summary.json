@@ -1,0 +1,23 @@
+{
+  "energy_pp_spearman_test": 0.9999778729591755,
+  "fold": 2,
+  "max_energy_plugin_scaled_error": 9.992007221626409e-16,
+  "max_existing_conformal_pvalue_error": 9.367506770274758e-17,
+  "max_existing_energy_score_error": 1.9984014443252818e-15,
+  "max_posterior_mean_weight_reconstruction_error": 7.716050021144838e-15,
+  "max_qbar_reconstruction_error": 0.0,
+  "n_calibration": 96,
+  "n_chains": 4,
+  "n_edges": 10,
+  "n_reference_train": 385,
+  "n_test_er_negative": 36,
+  "n_test_er_positive": 120,
+  "p": 15,
+  "posterior_draw_count": 32000,
+  "pp_cal_mixture_effective_draws_median": 31673.54859144699,
+  "pp_test_mixture_effective_draws_median": 31502.97202709641,
+  "pp_test_mixture_effective_draws_min": 6931.708969862486,
+  "pp_train_mixture_effective_draws_median": 31647.858940011993,
+  "retained_per_chain": 8000,
+  "rho": 0.5
+}

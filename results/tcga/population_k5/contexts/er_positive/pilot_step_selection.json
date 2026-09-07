@@ -1,0 +1,17 @@
+{
+  "attempts": [
+    {
+      "acceptance": 0.825,
+      "attempt": 1,
+      "failure": 0.0,
+      "step": 0.002737936772046589
+    },
+    {
+      "acceptance": 0.685,
+      "attempt": 2,
+      "failure": 0.0,
+      "step": 0.0035593178036605654
+    }
+  ],
+  "selected_step": 0.0035593178036605654
+}

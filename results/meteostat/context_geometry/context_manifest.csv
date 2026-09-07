@@ -1,0 +1,20 @@
+context,n_fields,scope,interpretation
+global_train_raw,1752,training-only,training geometry including diurnal/baseline structure
+global_train_anomaly,1752,training-only,training geometry after training-only hourly climatology removal
+global_train_innovation,1741,training-only,12-hour persistence-innovation geometry
+train_weather_regime_0_raw,327,training-only,raw fields in training-fitted anomaly regime 0
+train_weather_regime_0_anomaly,327,training-only,de-diurnalized fields in training-fitted anomaly regime 0
+train_weather_regime_1_raw,127,training-only,raw fields in training-fitted anomaly regime 1
+train_weather_regime_1_anomaly,127,training-only,de-diurnalized fields in training-fitted anomaly regime 1
+train_weather_regime_2_raw,806,training-only,raw fields in training-fitted anomaly regime 2
+train_weather_regime_2_anomaly,806,training-only,de-diurnalized fields in training-fitted anomaly regime 2
+train_weather_regime_3_raw,492,training-only,raw fields in training-fitted anomaly regime 3
+train_weather_regime_3_anomaly,492,training-only,de-diurnalized fields in training-fitted anomaly regime 3
+descriptive_winter_raw,720,full-year descriptive,all winter raw fields; not prospective
+descriptive_winter_anomaly,720,full-year descriptive,all winter de-diurnalized fields; not prospective
+descriptive_spring_raw,736,full-year descriptive,all spring raw fields; not prospective
+descriptive_spring_anomaly,736,full-year descriptive,all spring de-diurnalized fields; not prospective
+descriptive_summer_raw,736,full-year descriptive,all summer raw fields; not prospective
+descriptive_summer_anomaly,736,full-year descriptive,all summer de-diurnalized fields; not prospective
+descriptive_autumn_raw,728,full-year descriptive,all autumn raw fields; not prospective
+descriptive_autumn_anomaly,728,full-year descriptive,all autumn de-diurnalized fields; not prospective

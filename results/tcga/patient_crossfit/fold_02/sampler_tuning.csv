@@ -1,0 +1,12 @@
+candidate_h,pilot_acceptance,pilot_failure_rate,selected
+0.000625,1.0,0.0,False
+0.00125,1.0,0.0,False
+0.0025,1.0,0.0,False
+0.005,1.0,0.0,False
+0.01,1.0,0.0,False
+0.02,0.998,0.0,False
+0.04,0.984,0.0,False
+0.08,0.872,0.0,True
+0.16,0.254,0.0,False
+0.32,0.0,0.0,False
+0.64,0.0,0.0,False

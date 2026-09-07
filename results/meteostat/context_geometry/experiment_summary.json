@@ -1,0 +1,90 @@
+{
+  "experiment": "B_meteostat_posterior_context_geometry",
+  "profile": "paper",
+  "data": {
+    "date_range": [
+      "2023-01-01",
+      "2024-01-01"
+    ],
+    "prepared_time_points": 2920,
+    "stations": 8,
+    "variables_per_station": 4,
+    "field_dimension": 32,
+    "graph_edges": 16,
+    "aggregation_hours": 3,
+    "innovation_hours": 12,
+    "forecast_pair_counts": {
+      "train": 1741,
+      "calibration": 573,
+      "test": 573
+    }
+  },
+  "model": {
+    "rho": 1.0,
+    "wishart_nu": 6.0,
+    "wishart_psi_scale": 0.16666666666666666,
+    "prior_mean": "I_d",
+    "sampler": "exact product-AIRM ConeMALA from shared corrected core"
+  },
+  "diagnostic_gate": {
+    "rhat_threshold": 1.05,
+    "min_ess_threshold": 400.0,
+    "contexts_requested": 19,
+    "contexts_completed_with_posterior": 19,
+    "contexts_passed": 19,
+    "contexts_failed_or_excluded": 0,
+    "scientific_comparisons_use_only_passed_contexts": true
+  },
+  "dediurnalization": {
+    "max_abs_training_hour_anomaly_mean": 1.9355395013784693e-15,
+    "raw_regime_hour_cramers_v": 0.5275211751155093,
+    "anomaly_regime_hour_cramers_v": 0.09935174705333273
+  },
+  "headline_pairwise_mean_geometry": {
+    "raw_vs_anomaly": {
+      "geometry_a": "global_train_anomaly",
+      "geometry_b": "global_train_raw",
+      "mean_edge_affine_invariant_distance": 0.8869492517719302,
+      "median_edge_affine_invariant_distance": 0.7649732207669055,
+      "maximum_edge_affine_invariant_distance": 2.094479712776548,
+      "precision_relative_frobenius_change": 0.09301073629159567
+    },
+    "anomaly_vs_innovation": {
+      "geometry_a": "global_train_anomaly",
+      "geometry_b": "global_train_innovation",
+      "mean_edge_affine_invariant_distance": 3.5756523772432534,
+      "median_edge_affine_invariant_distance": 3.599456971563093,
+      "maximum_edge_affine_invariant_distance": 5.350753965858369,
+      "precision_relative_frobenius_change": 0.2928701723376456
+    },
+    "raw_vs_innovation": {
+      "geometry_a": "global_train_innovation",
+      "geometry_b": "global_train_raw",
+      "mean_edge_affine_invariant_distance": 3.1840077091878753,
+      "median_edge_affine_invariant_distance": 3.0834858580910023,
+      "maximum_edge_affine_invariant_distance": 4.582060218924049,
+      "precision_relative_frobenius_change": 0.2838044305261486
+    },
+    "mean_between_regime_anomaly_distance": 2.8003731901349203,
+    "mean_between_season_anomaly_distance": 3.5105458321131895
+  },
+  "leading_mode_pressure_summary": {
+    "global_train_anomaly": {
+      "mean_leading_eigenvalue_share": 0.8482620995899405,
+      "mean_probability_pressure_dominant": 0.99971875,
+      "edges_with_pressure_as_mean_block_dominant": 16,
+      "edge_count": 16
+    },
+    "global_train_innovation": {
+      "mean_leading_eigenvalue_share": 0.8919638901405419,
+      "mean_probability_pressure_dominant": 1.0,
+      "edges_with_pressure_as_mean_block_dominant": 16,
+      "edge_count": 16
+    }
+  },
+  "interpretation": {
+    "seasonal": "full-season posteriors are descriptive, not prospective",
+    "probabilities": "P(D_e>delta) is a practical effect-size summary for independently fitted continuous posteriors; Experiment A provides known-truth calibration",
+    "causality": "Gaussian precision is a working conditional second-order model, not a causal weather model"
+  }
+}

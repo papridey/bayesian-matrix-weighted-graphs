@@ -1,0 +1,21 @@
+{
+  "acceptance_by_chain": [
+    0.7482666666666666,
+    0.7496333333333334,
+    0.7512,
+    0.7485333333333334
+  ],
+  "burn_acceptance_by_chain": [
+    0.7635,
+    0.7495,
+    0.7385,
+    0.747
+  ],
+  "context": "er_negative",
+  "diagnostics_pass": true,
+  "max_numerical_failure_rate": 0.0,
+  "max_rank_split_rhat": 1.0002063049200076,
+  "min_ess": 16021.014753304016,
+  "n_obs": 179,
+  "selected_step": 0.011950558659217876
+}

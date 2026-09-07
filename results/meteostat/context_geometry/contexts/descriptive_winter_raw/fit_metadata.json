@@ -1,0 +1,56 @@
+{
+  "profile": "paper",
+  "context": "descriptive_winter_raw",
+  "scope": "full-year descriptive",
+  "interpretation": "all winter raw fields; not prospective",
+  "n_fields": 720,
+  "data_hash": "a2abdee83cd3d3ecd07365a185d93b8c79e1b74e78030342d2d6fc27cce8eabc",
+  "rho": 1.0,
+  "nu": 6.0,
+  "psi_scale": 0.16666666666666666,
+  "n_chains": 4,
+  "burn_in": 2000,
+  "retained": 4000,
+  "thin": 5,
+  "selected_step": 0.0022222222222222222,
+  "saved_draws": 5000,
+  "diagnostics": {
+    "max_rank_split_rhat": 1.002280559281592,
+    "min_ess": 2900.807606309736,
+    "min_acceptance": 0.6548,
+    "max_acceptance": 0.6648,
+    "mean_acceptance": 0.6595625,
+    "max_numerical_failure_rate": 0.0,
+    "passed": true,
+    "production_acceptance_by_chain": [
+      0.6648,
+      0.6548,
+      0.6625,
+      0.65615
+    ],
+    "burn_acceptance_by_chain": [
+      0.668,
+      0.661,
+      0.663,
+      0.6585
+    ],
+    "runtime_sec_by_chain": [
+      45.7677454999648,
+      45.45751391595695,
+      47.763865166925825,
+      46.75078587490134
+    ],
+    "pilot_attempts": [
+      {
+        "attempt": 1,
+        "step_size": 0.0022222222222222222,
+        "acceptance": [
+          0.5916666666666667,
+          0.575
+        ],
+        "mean_acceptance": 0.5833333333333333,
+        "maximum_failure_rate": 0.0
+      }
+    ]
+  }
+}

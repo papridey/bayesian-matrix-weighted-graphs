@@ -1,0 +1,67 @@
+{
+  "profile": "paper",
+  "output_dir": "results/experiment_A/controlled_structural_change_v2/paper",
+  "sample_sizes": [
+    200,
+    500,
+    1000
+  ],
+  "effect_sizes": [
+    0.5,
+    0.75,
+    1.0,
+    1.5
+  ],
+  "families": [
+    "sparse",
+    "orientation"
+  ],
+  "include_mixed": true,
+  "mixed_effect_size": 1.0,
+  "rho": 0.5,
+  "nu": 5.0,
+  "psi_scale": 0.2,
+  "truth_scale": 1.0,
+  "n_chains": 4,
+  "burn_in": 4000,
+  "retained": 12000,
+  "thin": 10,
+  "h_at_200": 0.008,
+  "credible_level": 0.9,
+  "comparison_draws": 8000,
+  "direction_draws": 4000,
+  "separation_cutoff": 0.95,
+  "null_quantile": 0.95,
+  "eta_active_threshold": 0.1,
+  "mode_gap_threshold": 0.1,
+  "fixed_deltas": [
+    0.25,
+    0.5,
+    0.75,
+    1.0,
+    1.5
+  ],
+  "rhat_threshold": 1.05,
+  "min_ess_threshold": 400.0,
+  "save_samples": true,
+  "dataset_seeds": [
+    11,
+    22,
+    33,
+    44,
+    55
+  ],
+  "scenario_hash": "8009259168b53f6b40fc6ff967ab1e07f81e90c6ca2365cc8f1b474c2c10de76",
+  "edge_labels": [
+    "Immune--Metabolic",
+    "Metabolic--Structural",
+    "Structural--Signalling",
+    "Signalling--Epigenetic",
+    "Epigenetic--Immune",
+    "Immune--Structural"
+  ],
+  "primary_detection_statistic": "R_e = P(D_candidate > D_null) from independent MC pairing",
+  "primary_change_call": "R_e >= 0.95",
+  "fixed_delta_probabilities": "descriptive only",
+  "sample_sizes_nested_within_replicate": true
+}

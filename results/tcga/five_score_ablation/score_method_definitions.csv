@@ -1,0 +1,6 @@
+method,uses_cca_maps,uses_edge_contrasts,uses_learned_edge_weights,uses_joint_graph_likelihood,definition,purpose
+raw_projected_magnitude,True,False,False,False,sum_e[(a_ei^T z_i)^2 + (a_ej^T z_j)^2],Tests whether raw magnitudes in the frozen CCA projections already explain the signal.
+unweighted_cca_contrasts,True,True,False,False,sum_e delta_e(z)^2,Tests whether the frozen CCA disagreements alone explain the signal.
+independent_edge_precision,True,True,True,False,rho||z||^2 + sum_e [1/Var_train(delta_e)] delta_e(z)^2,Key ablation: edge-specific marginal precision weighting without global graph coupling.
+empirical_covariance,False,False,False,False,z^T Sigma_train^{-1} z,Tests whether ordinary full sample-covariance energy already explains the signal.
+proposed_mapped_graph,True,True,True,True,"z^T Qbar_A z, Qbar_A=rho I+sum_e wbar_e b_e b_e^T",Proposed jointly inferred mapped graph score.

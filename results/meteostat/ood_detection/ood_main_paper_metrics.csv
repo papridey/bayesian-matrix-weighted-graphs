@@ -1,0 +1,2 @@
+selected_batch_statistic,selected_score_threshold,validation_fpr_budget,validation_auroc,validation_auprc,validation_tpr,validation_fpr,validation_tp,validation_fp,final_test_auroc,final_test_auprc,final_test_tpr,final_test_fpr,final_test_tp,final_test_fp,final_test_n_ood,final_test_n_id
+trimmed_mean_dropmax,3.648058494455903,0.05,0.8875,0.8832919495962974,0.625,0.05,10,1,0.8346666666666667,0.8481810703679601,0.36,0.0,9,0,25,30

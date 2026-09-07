@@ -1,0 +1,5 @@
+anomaly_regime_index,training_novelty_quantile,distance2_threshold,n_training_fields
+0,0.95,28.895646285683565,327
+1,0.95,57.23584890326912,127
+2,0.95,19.64430605710597,806
+3,0.95,43.225330160213005,492

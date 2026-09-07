@@ -1,0 +1,9 @@
+{
+  "maximum_absolute_training_hour_anomaly_mean": 1.9355395013784693e-15,
+  "raw_feature_regime_hour_training_cramers_v": 0.5275211751155093,
+  "anomaly_regime_hour_training_cramers_v": 0.09935174705333273,
+  "cramers_v_reduction_raw_minus_anomaly": 0.4281694280621766,
+  "tendency_hours": 12.0,
+  "smoothing_hours": 12.0,
+  "climatology_fit_scope": "training observations only"
+}

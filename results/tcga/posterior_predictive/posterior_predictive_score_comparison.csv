@@ -1,0 +1,2 @@
+comparison,pearson_score_correlation,spearman_score_correlation,max_abs_plugin_minus_energy_scaled,fraction_patients_pp_score_above_energy_score
+posterior_predictive vs energy,0.9999136798149658,0.9999907196529808,5.329070518200751e-15,0.33974358974358976

@@ -1,0 +1,56 @@
+{
+  "profile": "paper",
+  "context": "train_weather_regime_3_raw",
+  "scope": "training-only",
+  "interpretation": "raw fields in training-fitted anomaly regime 3",
+  "n_fields": 492,
+  "data_hash": "c48e9cca68bc51e5caf7a14c27fe6dff245978c10d68e2017dc19a948fc96395",
+  "rho": 1.0,
+  "nu": 6.0,
+  "psi_scale": 0.16666666666666666,
+  "n_chains": 4,
+  "burn_in": 2000,
+  "retained": 4000,
+  "thin": 5,
+  "selected_step": 0.0032520325203252032,
+  "saved_draws": 5000,
+  "diagnostics": {
+    "max_rank_split_rhat": 1.00296285316797,
+    "min_ess": 2538.96486616338,
+    "min_acceptance": 0.6235,
+    "max_acceptance": 0.6365,
+    "mean_acceptance": 0.63015,
+    "max_numerical_failure_rate": 0.0,
+    "passed": true,
+    "production_acceptance_by_chain": [
+      0.6365,
+      0.6281,
+      0.6325,
+      0.6235
+    ],
+    "burn_acceptance_by_chain": [
+      0.633,
+      0.6205,
+      0.627,
+      0.5915
+    ],
+    "runtime_sec_by_chain": [
+      45.903409374994226,
+      44.48977437498979,
+      45.75286795804277,
+      47.42385087499861
+    ],
+    "pilot_attempts": [
+      {
+        "attempt": 1,
+        "step_size": 0.0032520325203252032,
+        "acceptance": [
+          0.6166666666666667,
+          0.6166666666666667
+        ],
+        "mean_acceptance": 0.6166666666666667,
+        "maximum_failure_rate": 0.0
+      }
+    ]
+  }
+}

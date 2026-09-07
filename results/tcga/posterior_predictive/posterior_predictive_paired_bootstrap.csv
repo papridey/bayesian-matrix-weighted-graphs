@@ -1,0 +1,2 @@
+comparison,delta_auroc,delta_auroc_ci95_low,delta_auroc_ci95_high,bootstrap_prob_delta_auroc_gt_0,delta_auprc,delta_auprc_ci95_low,delta_auprc_ci95_high,bootstrap_prob_delta_auprc_gt_0
+posterior_predictive minus energy,0.00017661439500271658,-0.00012084142815971533,0.0005114845834224739,0.8685,-0.0002680310538915043,-0.002493614408667702,0.001424031529036227,0.417

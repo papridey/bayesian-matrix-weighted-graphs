@@ -1,0 +1,25 @@
+{
+  "fit_on": "ER-positive reference-training only",
+  "methods": {
+    "empirical_covariance": {
+      "center": 12.423772180502212,
+      "scale": 6.136201284478976
+    },
+    "independent_edge_precision": {
+      "center": 14.437919613171616,
+      "scale": 7.880503229288255
+    },
+    "proposed_mapped_graph": {
+      "center": 11.159617438427524,
+      "scale": 5.939280973243675
+    },
+    "raw_projected_magnitude": {
+      "center": 16.16283524741719,
+      "scale": 8.01877500647985
+    },
+    "unweighted_cca_contrasts": {
+      "center": 10.143653193858531,
+      "scale": 6.143496434231837
+    }
+  }
+}

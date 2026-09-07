@@ -1,0 +1,24 @@
+{
+  "build": "Experiment_C_r1_scalar_edge_maps_v1",
+  "cca_ridge": 0.05,
+  "cycle_orbit_size": 12,
+  "cycle_pair_incidence": 6,
+  "edge_dimension": 1,
+  "expression_sha256": "263bf67245cc4b9062676583c0ff0306f08471a26aafd5504037e1da22133746",
+  "expression_source": "/Users/papridey/Documents/UCSC/ICLR_2027/gene_module_posterior_geometry/data/cache/TCGA.BRCA.HiSeqV2.gz",
+  "fit_before_clinical_labels": true,
+  "full_primary_cohort_n": 1097,
+  "gauge_invariance_audit": {
+    "energy_original": 0.013849707390575866,
+    "energy_transformed": 0.013849707390575868,
+    "relative_error": 1.252534387229879e-16
+  },
+  "map_method": "label-blind regularized pairwise CCA; leading direction only",
+  "max_empirical_projected_corr": 0.566948786789181,
+  "mean_empirical_projected_corr": 0.40272955098904395,
+  "median_empirical_projected_corr": 0.41255355143444217,
+  "min_empirical_projected_corr": 0.1720592993158259,
+  "q_identity_min_eigenvalue": 0.4999999999999992,
+  "scalar_edge_maps_hash": "a905e75316b7c1e2152091ac04620c03080673c3346a51aef21b821da57d02c7",
+  "standardized_panel_hash": "9556a7d49f92fa60895e6ff9788784145caa120f64bab6f563afe3e54b6dcadc"
+}

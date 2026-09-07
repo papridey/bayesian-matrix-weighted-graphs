@@ -1,0 +1,56 @@
+{
+  "profile": "paper",
+  "context": "global_train_raw",
+  "scope": "training-only",
+  "interpretation": "training geometry including diurnal/baseline structure",
+  "n_fields": 1752,
+  "data_hash": "9773eb3623fd327dad3e718f018545b2b5e31d221fd2bf9b91d17129ba2a8afa",
+  "rho": 1.0,
+  "nu": 6.0,
+  "psi_scale": 0.16666666666666666,
+  "n_chains": 4,
+  "burn_in": 2000,
+  "retained": 4000,
+  "thin": 5,
+  "selected_step": 0.0009132420091324202,
+  "saved_draws": 5000,
+  "diagnostics": {
+    "max_rank_split_rhat": 1.0034773426298877,
+    "min_ess": 3712.3938573940572,
+    "min_acceptance": 0.6144,
+    "max_acceptance": 0.629,
+    "mean_acceptance": 0.6199625,
+    "max_numerical_failure_rate": 0.0,
+    "passed": true,
+    "production_acceptance_by_chain": [
+      0.61655,
+      0.629,
+      0.6199,
+      0.6144
+    ],
+    "burn_acceptance_by_chain": [
+      0.605,
+      0.6085,
+      0.6225,
+      0.6085
+    ],
+    "runtime_sec_by_chain": [
+      46.384981250041164,
+      45.88912316702772,
+      49.15512624999974,
+      45.41046812501736
+    ],
+    "pilot_attempts": [
+      {
+        "attempt": 1,
+        "step_size": 0.0009132420091324202,
+        "acceptance": [
+          0.6166666666666667,
+          0.5666666666666667
+        ],
+        "mean_acceptance": 0.5916666666666667,
+        "maximum_failure_rate": 0.0
+      }
+    ]
+  }
+}

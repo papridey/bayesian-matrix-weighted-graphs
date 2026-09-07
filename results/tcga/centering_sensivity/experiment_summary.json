@@ -1,0 +1,21 @@
+{
+  "build": "Experiment_C_r1_scalar_centering_v1",
+  "clinical_loaded_after_maps_frozen": true,
+  "clinical_metadata": {
+    "clinical_path": "/Users/papridey/Documents/UCSC/ICLR_2027/gene_module_posterior_geometry/data/cache/TCGA.BRCA.BRCA_clinicalMatrix",
+    "clinical_sha256": "39eb3be0fb86e6a577bd2cc01502a7fa5a271e1e1cba294e9dc644ad99580d7f",
+    "counts": {
+      "ER-negative": 179,
+      "ER-positive": 601,
+      "None": 317
+    },
+    "er_feature": "ER_Status_nature2012",
+    "orientation": "samples_by_rows"
+  },
+  "primary": "common full-cohort gene centering/scaling",
+  "profile": "paper",
+  "retained_fraction": 0.9407614249769902,
+  "same_frozen_maps_primary_and_centered": true,
+  "scalar_edge_maps_hash": "a905e75316b7c1e2152091ac04620c03080673c3346a51aef21b821da57d02c7",
+  "sensitivity": "subtract ER-specific gene means after common scaling; no rescaling"
+}

@@ -1,0 +1,8 @@
+quantity,value
+n_rows_M,120.0
+n_cols_M,10.0
+numerical_rank,10.0
+smallest_singular_value,1.3351664621565866
+largest_singular_value,4.133277413723004
+svd_tolerance,1.1013263404508154e-13
+condition_number,3.0957019449446435
