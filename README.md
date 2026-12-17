@@ -1,10 +1,16 @@
-# Bayesian Matrix-Weighted Graphs
+# Bayesian Matrix-Weighted Graphs (BMWG)
 
+Code and reproducibility resources accompanying:
+
+**Papri Dey.**  
+[Bayesian Matrix-Weighted Graphs for Context-Dependent Multivariate Relationships](https://openreview.net/forum?id=RhBMJ6DiHi).  
+International Conference on Learning Representations
+(**ICLR 2027**), accepted.
+
+[OpenReview](https://openreview.net/forum?id=RhBMJ6DiHi) |
+[arXiv](https://arxiv.org/abs/2609.08055)
 Code and processed outputs accompanying
 
-**Papri Dey**,  
-*Bayesian Matrix-Valued Graphs for Learning Context-Dependent Multivariate Relationships*,  
-2026.
 
 ## Overview
 
@@ -33,7 +39,7 @@ incompatibility analysis are the focus of this repository.
 ## Paper
 
 > Papri Dey.  
-> *Bayesian Matrix-Valued Graphs for Learning Context-Dependent Multivariate
+> *Bayesian Matrix-Weighted Graphs for Learning Context-Dependent Multivariate
 > Relationships.*  
 > 2026.
 
