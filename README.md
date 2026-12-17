@@ -36,16 +36,10 @@ posterior samples for the BMWG model. The BMWG statistical framework,
 posterior deformation analysis, fixed-map construction, and calibrated
 incompatibility analysis are the focus of this repository.
 
-## Paper
+## Related Work: ConeMALA
 
-**Papri Dey.**  
-[Bayesian Matrix-Weighted Graphs for Context-Dependent Multivariate Relationships](https://openreview.net/forum?id=RhBMJ6DiHi).  
-International Conference on Learning Representations
-(**ICLR 2027**), accepted.
-
-
-
-The posterior sampler used in this work is described separately in:
+The geometry-aware posterior sampler used in BMWG
+is described in the following companion paper:
 
 > Papri Dey.  
 > *Geometry-Aware Langevin Sampling for Matrix-Valued Graph Learning.*  
@@ -54,7 +48,7 @@ The posterior sampler used in this work is described separately in:
 ## Repository structure
 
 ```text
-bayesian-matrix-valued-graphs/
+bayesian-matrix-weighted-graphs/
 │
 ├── README.md
 ├── LICENSE
