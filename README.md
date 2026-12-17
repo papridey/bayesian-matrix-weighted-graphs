@@ -32,16 +32,16 @@ changes, and split-conformal calibration is used for observation-level
 structural incompatibility.
 
 **ConeMALA** is the geometry-aware MCMC inference engine used to obtain
-posterior samples for the BMVG model. The BMVG statistical framework,
+posterior samples for the BMWG model. The BMWG statistical framework,
 posterior deformation analysis, fixed-map construction, and calibrated
 incompatibility analysis are the focus of this repository.
 
 ## Paper
 
-> Papri Dey.  
-> *Bayesian Matrix-Weighted Graphs for Learning Context-Dependent Multivariate
-> Relationships.*  
-> 2026.
+**Papri Dey.**  
+[Bayesian Matrix-Weighted Graphs for Context-Dependent Multivariate Relationships](https://openreview.net/forum?id=RhBMJ6DiHi).  
+International Conference on Learning Representations
+(**ICLR 2027**), accepted.
 
 
 
