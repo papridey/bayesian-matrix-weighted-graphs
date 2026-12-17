@@ -1,21 +1,19 @@
 cff-version: 1.2.0
 message: "If you use this software, please cite the accompanying paper."
-title: "Bayesian Matrix-Valued Graphs"
+title: "Bayesian Matrix-Weighted Graphs (BMWG)"
 type: software
 authors:
-  - family-names: "Dey"
-    given-names: "Papri"
-
-repository-code: "https://github.com/<YOUR_GITHUB_USERNAME>/bayesian-matrix-valued-graphs"
-
+  - family-names: Dey
+    given-names: Papri
+repository-code: "https://github.com/papridey/bayesian-matrix-weighted-graphs"
 license: MIT
-version: "0.1.0"
-date-released: "2026-09-06"
 
 preferred-citation:
-  type: article
+  type: conference-paper
   authors:
-    - family-names: "Dey"
-      given-names: "Papri"
-  title: "Bayesian Matrix-Valued Graphs for Learning Context-Dependent Multivariate Relationships"
-  year: 2026
+    - family-names: Dey
+      given-names: Papri
+  title: "Bayesian Matrix-Weighted Graphs for Context-Dependent Multivariate Relationships"
+  collection-title: "International Conference on Learning Representations (ICLR)"
+  year: 2027
+  url: "https://openreview.net/forum?id=RhBMJ6DiHi"
