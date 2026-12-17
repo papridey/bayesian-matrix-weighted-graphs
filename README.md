@@ -1,4 +1,4 @@
-# Bayesian Matrix-Valued Graphs
+# Bayesian Matrix-Weighted Graphs
 
 Code and processed outputs accompanying
 
@@ -10,7 +10,7 @@ Code and processed outputs accompanying
 
 Many scientific graphs associate several variables with each node, so a single
 scalar edge weight may not adequately describe a multivariate relationship.
-This repository implements a **Bayesian matrix-valued graph (BMVG)** framework
+This repository implements a **Bayesian matrix-weighted graph (BMWG)** framework
 in which graph edges carry symmetric positive-definite (SPD) weights.
 
 The accompanying paper studies three related questions:
