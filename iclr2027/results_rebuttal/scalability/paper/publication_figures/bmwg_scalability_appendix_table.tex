@@ -1,0 +1,19 @@
+% Requires \usepackage{booktabs}
+\begin{table}[t]
+\centering
+\small
+\setlength{\tabcolsep}{5pt}
+\caption{Additional timing and detection diagnostics for the scalability study. Evaluation and transition costs are means over five seeds. The displayed transition time in milliseconds equals the recorded seconds per 1,000 production transitions. Geometry percentage is its share of complete workflow time. The $R_{e^\star}$ column reports the minimum across seeds. Both convergence gates pass in all five seeds at each graph size.}
+\label{tab:bmwg_scalability_extra}
+\begin{tabular}{rrrrrrrr}
+\toprule
+$m$ & $p=md$ & Eval. (ms) & MH step (ms) & Geometry (\%) & Min $R_{e^\star}$ & Gates & FP \\
+\midrule
+5 & 15 & 0.178 & 0.690 & 0.168 & 0.968 & 5/5 & 0/20 \\
+10 & 30 & 0.342 & 1.351 & 0.166 & 0.959 & 5/5 & 0/45 \\
+20 & 60 & 0.711 & 2.740 & 0.166 & 0.972 & 5/5 & 0/95 \\
+50 & 150 & 2.553 & 7.527 & 0.146 & 0.980 & 5/5 & 0/245 \\
+100 & 300 & 8.342 & 20.289 & 0.107 & 0.986 & 5/5 & 0/495 \\
+\bottomrule
+\end{tabular}
+\end{table}

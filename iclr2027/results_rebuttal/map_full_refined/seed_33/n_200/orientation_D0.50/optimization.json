@@ -1,0 +1,136 @@
+{
+  "baseline": {
+    "objective": 401.7515855747226,
+    "grad_inf": 2.123343084521186e-06,
+    "success": true,
+    "optimizer_success": true,
+    "optimizer_method": "L-BFGS-B",
+    "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+    "selected_start": 3,
+    "n_starts": 3,
+    "n_successful": 3,
+    "grad_tol": 0.001,
+    "objective_tie_tol": 1e-07,
+    "lowest_objective_found": 401.7515855747226,
+    "trials": [
+      {
+        "start": 1,
+        "selected_stage": "L-BFGS-B",
+        "stages": [
+          {
+            "method": "L-BFGS-B",
+            "fun": 401.7515855747238,
+            "grad_inf": 3.542430181790474e-06,
+            "valid": true,
+            "optimizer_success": true,
+            "success": true,
+            "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+            "nit": 24
+          }
+        ]
+      },
+      {
+        "start": 2,
+        "selected_stage": "L-BFGS-B",
+        "stages": [
+          {
+            "method": "L-BFGS-B",
+            "fun": 401.7515855747242,
+            "grad_inf": 4.161651995495155e-06,
+            "valid": true,
+            "optimizer_success": true,
+            "success": true,
+            "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+            "nit": 24
+          }
+        ]
+      },
+      {
+        "start": 3,
+        "selected_stage": "L-BFGS-B",
+        "stages": [
+          {
+            "method": "L-BFGS-B",
+            "fun": 401.7515855747226,
+            "grad_inf": 2.123343084521186e-06,
+            "valid": true,
+            "optimizer_success": true,
+            "success": true,
+            "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+            "nit": 26
+          }
+        ]
+      }
+    ],
+    "runtime_sec": 0.02250237506814301,
+    "score_W_fro": 6.082150666487054e-06
+  },
+  "candidate": {
+    "objective": 390.7427829479362,
+    "grad_inf": 2.1292803334447065e-06,
+    "success": true,
+    "optimizer_success": true,
+    "optimizer_method": "L-BFGS-B",
+    "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+    "selected_start": 3,
+    "n_starts": 3,
+    "n_successful": 3,
+    "grad_tol": 0.001,
+    "objective_tie_tol": 1e-07,
+    "lowest_objective_found": 390.7427829479362,
+    "trials": [
+      {
+        "start": 1,
+        "selected_stage": "L-BFGS-B",
+        "stages": [
+          {
+            "method": "L-BFGS-B",
+            "fun": 390.74278294793663,
+            "grad_inf": 2.2852868981890786e-06,
+            "valid": true,
+            "optimizer_success": true,
+            "success": true,
+            "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+            "nit": 22
+          }
+        ]
+      },
+      {
+        "start": 2,
+        "selected_stage": "L-BFGS-B",
+        "stages": [
+          {
+            "method": "L-BFGS-B",
+            "fun": 390.7427829479373,
+            "grad_inf": 9.823452474371441e-06,
+            "valid": true,
+            "optimizer_success": true,
+            "success": true,
+            "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+            "nit": 25
+          }
+        ]
+      },
+      {
+        "start": 3,
+        "selected_stage": "L-BFGS-B",
+        "stages": [
+          {
+            "method": "L-BFGS-B",
+            "fun": 390.7427829479362,
+            "grad_inf": 2.1292803334447065e-06,
+            "valid": true,
+            "optimizer_success": true,
+            "success": true,
+            "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+            "nit": 25
+          }
+        ]
+      }
+    ],
+    "runtime_sec": 0.021252500009723008,
+    "score_W_fro": 4.218153733956884e-06
+  },
+  "paired_posterior_samples_found": true,
+  "map_optimization_pass": true
+}

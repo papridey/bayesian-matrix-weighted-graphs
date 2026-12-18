@@ -1,0 +1,70 @@
+{
+  "build": "EXPERIMENT_A_NATIVE_COMPETITORS_V4_ISOTROPIC_BMWG_20260909",
+  "source_experiment_A": "results/experiment_A/controlled_structural_change_v2/paper",
+  "scenario_hash": "8009259168b53f6b40fc6ff967ab1e07f81e90c6ca2365cc8f1b474c2c10de76",
+  "profile": "paper",
+  "isotropic_only": true,
+  "seeds": [
+    11,
+    22,
+    33,
+    44,
+    55
+  ],
+  "n_grid": [
+    200,
+    500,
+    1000
+  ],
+  "effects": [
+    0.5,
+    0.75,
+    1.0,
+    1.5
+  ],
+  "families": [
+    "sparse",
+    "orientation"
+  ],
+  "proposed": {
+    "model": "matrix-valued fixed-scaffold graph",
+    "inference": "exact saved product-AIRM ConeMALA paper posterior",
+    "refit": false
+  },
+  "BMWG_isotropic": {
+    "model": "Isotropic BMWG with W_e = w_e I_d",
+    "inference": "exact MALA in log w, equivalent to ConeMALA on SPD(1)^E",
+    "prior": "Gamma(shape=nu/2, scale=2*psi_scale), matching Wishart diagonal marginal and mean",
+    "n_chains": 4,
+    "burn_in": 2000,
+    "retained": 4000,
+    "thin": 5,
+    "step_multiplier": 1.0,
+    "rhat_threshold": 1.05,
+    "min_ess_threshold": 400.0,
+    "directional_note": "multivariate edge deformation direction is not representable under W_e=w_e I_d"
+  },
+  "DWW14": {
+    "model": "fused joint graphical lasso",
+    "inference": "native R JGL optimization",
+    "truth_used_for_tuning": false,
+    "validation_selection": "minimum mean held-out Gaussian NLL over lambda1/lambda2 grid"
+  },
+  "Flury84": {
+    "model": "common principal components",
+    "inference": "profiled Gaussian CPC maximum likelihood",
+    "truth_used_for_fitting": false
+  },
+  "PSV15": {
+    "model": "Bayesian multiple GGMs",
+    "inference": "authors' native multiGGM MATLAB MCMC",
+    "status": "identical data exported; native run required"
+  },
+  "evaluation": {
+    "n_validation": 500,
+    "n_test": 2000,
+    "training_data": "exact Experiment A paper observations",
+    "fresh_evaluation_data_only": true
+  },
+  "localization_note": "Average tied ranks are used. Proposed localization is on the known six-edge scaffold; FGL is also reported on all ten node pairs and under a post-fit scaffold restriction."
+}

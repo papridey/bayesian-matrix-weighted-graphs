@@ -1,0 +1,54 @@
+{
+  "blas_threads": 1,
+  "burn_in": 3000,
+  "chains": 4,
+  "core_sha256": "e179608a6db107b52bab46f682e07dbb562bed5befe73159985dd330bf0354f2",
+  "dimensions": [
+    3
+  ],
+  "driver_sha256": "ed77461082c162726394182a10a9fcda1f36ca8dbe417aab5bb430b4910721a9",
+  "effect": 1.0,
+  "environment": {
+    "cpu_count": 8,
+    "machine": "arm64",
+    "numpy": "2.2.6",
+    "pandas": "2.3.3",
+    "platform": "macOS-26.7.1-arm64-arm-64bit",
+    "python": "3.12.4",
+    "scipy": "1.16.2",
+    "threadpools": []
+  },
+  "eval_repeats": 10,
+  "max_rhat": 1.05,
+  "memory_limit_gib": 3.0,
+  "min_ess": 400,
+  "n_obs": 500,
+  "no_tune": false,
+  "output_dir": "results_rebuttal/scalability",
+  "overwrite": false,
+  "pair_draws": 1000,
+  "pilot_burn": 600,
+  "pilot_retained": 200,
+  "profile": "paper",
+  "resume": true,
+  "retained": 5000,
+  "rho": 0.5,
+  "save_samples": true,
+  "seeds": [
+    11,
+    22,
+    33,
+    44,
+    55
+  ],
+  "sizes": [
+    50,
+    100
+  ],
+  "step_size": 0.0032,
+  "strict": false,
+  "thin": 3,
+  "topologies": [
+    "cycle"
+  ]
+}

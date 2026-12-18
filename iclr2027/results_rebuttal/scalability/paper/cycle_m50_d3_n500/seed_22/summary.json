@@ -1,0 +1,566 @@
+{
+  "config_signature": "cb9b4e5f772e980d853b330bf80a63c5e75de4f9e0a1fb55714028ec44e11803",
+  "core_sha256": "e179608a6db107b52bab46f682e07dbb562bed5befe73159985dd330bf0354f2",
+  "driver_sha256": "ed77461082c162726394182a10a9fcda1f36ca8dbe417aab5bb430b4910721a9",
+  "environment": {
+    "cpu_count": 8,
+    "machine": "arm64",
+    "numpy": "2.2.6",
+    "pandas": "2.3.3",
+    "platform": "macOS-26.7.1-arm64-arm-64bit",
+    "python": "3.12.4",
+    "scipy": "1.16.2",
+    "threadpools": []
+  },
+  "experiment_definition": {
+    "data": "Three independently sampled Gaussian contexts: baseline, candidate, same-truth null",
+    "deformation": "Single-edge AIRM geodesic: true log eigs (0,...,0,effect)",
+    "detection": "P(D_candidate > D_null | data), independently paired draws",
+    "ess_time": "Per-context ESS divided by serial sum of production-chain wall seconds",
+    "initialization": "Dispersed starts centered on the specified Wishart prior mean, without using the planted truth",
+    "timing_note": "Workflow compute includes model/data/pilot/burn/production/diagnostics/geometry; excludes audits, extra evaluation benchmark, disk saving",
+    "tuning": "Common separately warmed pilot state, log-step bracketing and refinement; frozen production h"
+  },
+  "gradient_audit": {
+    "audit_elapsed_sec": 0.01846620801370591,
+    "edges_audited": [
+      0,
+      25,
+      49
+    ],
+    "max_relative_intrinsic_grad_error": 6.981661380815086e-07,
+    "max_relative_lebesgue_score_error": 9.524540133987316e-07
+  },
+  "parameters": {
+    "baseline_acceptance": 0.6754333333333333,
+    "baseline_chain_wall_sec": 547.2608385409694,
+    "baseline_logdet_ess_per_sec": 7.145696062740951,
+    "baseline_min_ess_per_sec": 7.145696062740951,
+    "baseline_precompute_sec": 0.0005164589965716004,
+    "baseline_step_size": 0.0013856406460551018,
+    "basic_diagnostic_gate_pass": true,
+    "burn_in": 3000,
+    "candidate_acceptance": 0.6790166666666666,
+    "candidate_chain_wall_sec": 539.9175230419496,
+    "candidate_logdet_ess_per_sec": 7.32939892291804,
+    "candidate_min_ess_per_sec": 7.32939892291804,
+    "candidate_precompute_sec": 0.0009090829407796264,
+    "candidate_step_size": 0.0013856406460551018,
+    "changed_edge": "(0, 1)",
+    "changed_edge_candidate_error": 0.07141378979623067,
+    "changed_edge_deformation_error": 0.10817833761078592,
+    "changed_edge_detected": true,
+    "changed_edge_detection_probability": 0.997,
+    "changed_edge_draw_median": 1.0290089596740066,
+    "changed_edge_draw_q05": 0.8466355196030712,
+    "changed_edge_draw_q95": 1.2139076485583271,
+    "changed_edge_est_distance": 0.9802952822251777,
+    "changed_edge_index": 0,
+    "changed_edge_null_draw_median": 0.4556859999914329,
+    "changed_edge_rank": 1,
+    "changed_edge_top1": true,
+    "changed_edge_true_distance": 1.0000000000000007,
+    "d": 3,
+    "data_generation_sec": 0.006034707999788225,
+    "diagnostics_sec": 54.17578874994069,
+    "draw_pair_count": 1000,
+    "effect_target": 1.0,
+    "extended_diagnostic_gate_pass": true,
+    "geometry_sec": 2.5628757079830393,
+    "inference_compute_sec": 1734.1602409589104,
+    "m": 50,
+    "max_extended_rhat": 1.0041184495751108,
+    "max_production_failure_rate": 0.0,
+    "max_split_rhat": 1.0014854264592805,
+    "min_ess": 3146.794592215991,
+    "min_extended_ess": 2594.618482071946,
+    "n_chains": 4,
+    "n_contexts": 3,
+    "n_edge_parameters": 300,
+    "n_obs": 500,
+    "null_acceptance": 0.70445,
+    "null_chain_wall_sec": 538.9580089589581,
+    "null_logdet_ess_per_sec": 7.006582016545573,
+    "null_min_ess_per_sec": 7.006582016545573,
+    "null_precompute_sec": 0.0006553339771926403,
+    "null_step_size": 0.0012894839181882504,
+    "p": 150,
+    "posterior_evaluation_ms": 2.5365332956425846,
+    "posterior_fit_sec_total": 1731.552128207637,
+    "production_sec_total": 1354.4165827091783,
+    "q": 50,
+    "retained_per_chain": 5000,
+    "rho": 0.5,
+    "sec_per_1000_production_transitions": 7.524536570606546,
+    "seed": 22,
+    "thin": 3,
+    "topology": "cycle",
+    "total_production_transitions": 180000,
+    "total_production_transitions_per_sec": 132.89855004577257,
+    "tuning_sec": 51.23788803990465,
+    "unchanged_edges_count": 49,
+    "unchanged_edges_false_positives": 0,
+    "unchanged_edges_max_postmean_distance": 0.5969587817676498,
+    "validation_eval_benchmark_sec": 0.02844324999023229,
+    "validation_gradient_audit_sec": 0.01846620801370591,
+    "version": "BMWG-scaling-v1.4",
+    "wishart_nu": 5.0,
+    "wishart_scale": 0.2,
+    "workflow_compute_sec": 1734.1662756669102
+  },
+  "sampler_by_context": {
+    "baseline": {
+      "acceptance_mean": 0.6754333333333333,
+      "basic_gate_pass": true,
+      "burn_acceptance_mean": 0.68275,
+      "burn_and_initialization_sec_total": 91.16502028994728,
+      "chain_wall_sec_total": 547.2608385409694,
+      "diagnostics_sec": 18.231777749955654,
+      "ess_logdet_per_sec": 7.145696062740951,
+      "ess_min_per_sec": 7.145696062740951,
+      "extended_gate_pass": true,
+      "failure_rate_max": 0.0,
+      "fit_sec_total": 580.4143323329045,
+      "max_extra_split_rhat": 1.0041184495751108,
+      "max_split_rhat": 1.0014854264592805,
+      "min_ess": 3259.122092708941,
+      "min_extra_ess": 2883.779459193224,
+      "pilot_trials": [
+        {
+          "acceptance": 0.925,
+          "failure_rate": 0.0,
+          "h": 0.0004,
+          "warmup_acceptance": 0.8716666666666667,
+          "warmup_history": [
+            {
+              "acceptance": 0.8716666666666667,
+              "failure_rate": 0.0,
+              "h": 0.0008
+            }
+          ],
+          "warmup_step": 0.0008,
+          "warmup_trials": 1
+        },
+        {
+          "acceptance": 0.88,
+          "failure_rate": 0.0,
+          "h": 0.0008,
+          "warmup_acceptance": 0.8716666666666667,
+          "warmup_history": [
+            {
+              "acceptance": 0.8716666666666667,
+              "failure_rate": 0.0,
+              "h": 0.0008
+            }
+          ],
+          "warmup_step": 0.0008,
+          "warmup_trials": 1
+        },
+        {
+          "acceptance": 0.725,
+          "failure_rate": 0.0,
+          "h": 0.0012000000000000001,
+          "warmup_acceptance": 0.8716666666666667,
+          "warmup_history": [
+            {
+              "acceptance": 0.8716666666666667,
+              "failure_rate": 0.0,
+              "h": 0.0008
+            }
+          ],
+          "warmup_step": 0.0008,
+          "warmup_trials": 1
+        },
+        {
+          "acceptance": 0.58,
+          "failure_rate": 0.0,
+          "h": 0.0016,
+          "warmup_acceptance": 0.8716666666666667,
+          "warmup_history": [
+            {
+              "acceptance": 0.8716666666666667,
+              "failure_rate": 0.0,
+              "h": 0.0008
+            }
+          ],
+          "warmup_step": 0.0008,
+          "warmup_trials": 1
+        },
+        {
+          "acceptance": 0.325,
+          "failure_rate": 0.0,
+          "h": 0.0024000000000000002,
+          "warmup_acceptance": 0.8716666666666667,
+          "warmup_history": [
+            {
+              "acceptance": 0.8716666666666667,
+              "failure_rate": 0.0,
+              "h": 0.0008
+            }
+          ],
+          "warmup_step": 0.0008,
+          "warmup_trials": 1
+        },
+        {
+          "acceptance": 0.215,
+          "failure_rate": 0.0,
+          "h": 0.0032,
+          "warmup_acceptance": 0.8716666666666667,
+          "warmup_history": [
+            {
+              "acceptance": 0.8716666666666667,
+              "failure_rate": 0.0,
+              "h": 0.0008
+            }
+          ],
+          "warmup_step": 0.0008,
+          "warmup_trials": 1
+        },
+        {
+          "acceptance": 0.7,
+          "failure_rate": 0.0,
+          "h": 0.0013856406460551018,
+          "warmup_acceptance": 0.8716666666666667,
+          "warmup_history": [
+            {
+              "acceptance": 0.8716666666666667,
+              "failure_rate": 0.0,
+              "h": 0.0008
+            }
+          ],
+          "warmup_step": 0.0008,
+          "warmup_trials": 1
+        }
+      ],
+      "precompute_sec": 0.0005164589965716004,
+      "production_sec_total": 456.09581825102214,
+      "production_transitions_total": 60000,
+      "retained_draws_total": 20000,
+      "step_size": 0.0013856406460551018,
+      "time_per_1000_transitions_sec": 7.601596970850369,
+      "tuning_sec": 14.921199582982808
+    },
+    "candidate": {
+      "acceptance_mean": 0.6790166666666666,
+      "basic_gate_pass": true,
+      "burn_acceptance_mean": 0.6770833333333333,
+      "burn_and_initialization_sec_total": 90.7165412089089,
+      "chain_wall_sec_total": 539.9175230419496,
+      "diagnostics_sec": 17.754658916965127,
+      "ess_logdet_per_sec": 7.32939892291804,
+      "ess_min_per_sec": 7.32939892291804,
+      "extended_gate_pass": true,
+      "failure_rate_max": 0.0,
+      "fit_sec_total": 575.924241457833,
+      "max_extra_split_rhat": 1.0008947797134027,
+      "max_split_rhat": 1.0006294491816583,
+      "min_ess": 3292.3731924208146,
+      "min_extra_ess": 2594.618482071946,
+      "pilot_trials": [
+        {
+          "acceptance": 0.94,
+          "failure_rate": 0.0,
+          "h": 0.0004,
+          "warmup_acceptance": 0.845,
+          "warmup_history": [
+            {
+              "acceptance": 0.845,
+              "failure_rate": 0.0,
+              "h": 0.0008
+            }
+          ],
+          "warmup_step": 0.0008,
+          "warmup_trials": 1
+        },
+        {
+          "acceptance": 0.88,
+          "failure_rate": 0.0,
+          "h": 0.0008,
+          "warmup_acceptance": 0.845,
+          "warmup_history": [
+            {
+              "acceptance": 0.845,
+              "failure_rate": 0.0,
+              "h": 0.0008
+            }
+          ],
+          "warmup_step": 0.0008,
+          "warmup_trials": 1
+        },
+        {
+          "acceptance": 0.73,
+          "failure_rate": 0.0,
+          "h": 0.0012000000000000001,
+          "warmup_acceptance": 0.845,
+          "warmup_history": [
+            {
+              "acceptance": 0.845,
+              "failure_rate": 0.0,
+              "h": 0.0008
+            }
+          ],
+          "warmup_step": 0.0008,
+          "warmup_trials": 1
+        },
+        {
+          "acceptance": 0.615,
+          "failure_rate": 0.0,
+          "h": 0.0016,
+          "warmup_acceptance": 0.845,
+          "warmup_history": [
+            {
+              "acceptance": 0.845,
+              "failure_rate": 0.0,
+              "h": 0.0008
+            }
+          ],
+          "warmup_step": 0.0008,
+          "warmup_trials": 1
+        },
+        {
+          "acceptance": 0.31,
+          "failure_rate": 0.0,
+          "h": 0.0024000000000000002,
+          "warmup_acceptance": 0.845,
+          "warmup_history": [
+            {
+              "acceptance": 0.845,
+              "failure_rate": 0.0,
+              "h": 0.0008
+            }
+          ],
+          "warmup_step": 0.0008,
+          "warmup_trials": 1
+        },
+        {
+          "acceptance": 0.17,
+          "failure_rate": 0.0,
+          "h": 0.0032,
+          "warmup_acceptance": 0.845,
+          "warmup_history": [
+            {
+              "acceptance": 0.845,
+              "failure_rate": 0.0,
+              "h": 0.0008
+            }
+          ],
+          "warmup_step": 0.0008,
+          "warmup_trials": 1
+        },
+        {
+          "acceptance": 0.68,
+          "failure_rate": 0.0,
+          "h": 0.0013856406460551018,
+          "warmup_acceptance": 0.845,
+          "warmup_history": [
+            {
+              "acceptance": 0.845,
+              "failure_rate": 0.0,
+              "h": 0.0008
+            }
+          ],
+          "warmup_step": 0.0008,
+          "warmup_trials": 1
+        },
+        {
+          "acceptance": 0.68,
+          "failure_rate": 0.0,
+          "h": 0.0012894839181882504,
+          "warmup_acceptance": 0.845,
+          "warmup_history": [
+            {
+              "acceptance": 0.845,
+              "failure_rate": 0.0,
+              "h": 0.0008
+            }
+          ],
+          "warmup_step": 0.0008,
+          "warmup_trials": 1
+        },
+        {
+          "acceptance": 0.665,
+          "failure_rate": 0.0,
+          "h": 0.001243937579553693,
+          "warmup_acceptance": 0.845,
+          "warmup_history": [
+            {
+              "acceptance": 0.845,
+              "failure_rate": 0.0,
+              "h": 0.0008
+            }
+          ],
+          "warmup_step": 0.0008,
+          "warmup_trials": 1
+        }
+      ],
+      "precompute_sec": 0.0009090829407796264,
+      "production_sec_total": 449.2009818330407,
+      "production_transitions_total": 60000,
+      "retained_draws_total": 20000,
+      "step_size": 0.0013856406460551018,
+      "time_per_1000_transitions_sec": 7.486683030550679,
+      "tuning_sec": 18.251150415977463
+    },
+    "null_repeat": {
+      "acceptance_mean": 0.70445,
+      "basic_gate_pass": true,
+      "burn_acceptance_mean": 0.70975,
+      "burn_and_initialization_sec_total": 89.83822633384261,
+      "chain_wall_sec_total": 538.9580089589581,
+      "diagnostics_sec": 18.189352083019912,
+      "ess_logdet_per_sec": 7.006582016545573,
+      "ess_min_per_sec": 7.006582016545573,
+      "extended_gate_pass": true,
+      "failure_rate_max": 0.0,
+      "fit_sec_total": 575.2135544168996,
+      "max_extra_split_rhat": 1.0011582063915412,
+      "max_split_rhat": 1.0007636453289535,
+      "min_ess": 3146.794592215991,
+      "min_extra_ess": 2870.7654418293055,
+      "pilot_trials": [
+        {
+          "acceptance": 0.925,
+          "failure_rate": 0.0,
+          "h": 0.0004,
+          "warmup_acceptance": 0.89,
+          "warmup_history": [
+            {
+              "acceptance": 0.89,
+              "failure_rate": 0.0,
+              "h": 0.0008
+            }
+          ],
+          "warmup_step": 0.0008,
+          "warmup_trials": 1
+        },
+        {
+          "acceptance": 0.865,
+          "failure_rate": 0.0,
+          "h": 0.0008,
+          "warmup_acceptance": 0.89,
+          "warmup_history": [
+            {
+              "acceptance": 0.89,
+              "failure_rate": 0.0,
+              "h": 0.0008
+            }
+          ],
+          "warmup_step": 0.0008,
+          "warmup_trials": 1
+        },
+        {
+          "acceptance": 0.745,
+          "failure_rate": 0.0,
+          "h": 0.0012000000000000001,
+          "warmup_acceptance": 0.89,
+          "warmup_history": [
+            {
+              "acceptance": 0.89,
+              "failure_rate": 0.0,
+              "h": 0.0008
+            }
+          ],
+          "warmup_step": 0.0008,
+          "warmup_trials": 1
+        },
+        {
+          "acceptance": 0.68,
+          "failure_rate": 0.0,
+          "h": 0.0016,
+          "warmup_acceptance": 0.89,
+          "warmup_history": [
+            {
+              "acceptance": 0.89,
+              "failure_rate": 0.0,
+              "h": 0.0008
+            }
+          ],
+          "warmup_step": 0.0008,
+          "warmup_trials": 1
+        },
+        {
+          "acceptance": 0.4,
+          "failure_rate": 0.0,
+          "h": 0.0024000000000000002,
+          "warmup_acceptance": 0.89,
+          "warmup_history": [
+            {
+              "acceptance": 0.89,
+              "failure_rate": 0.0,
+              "h": 0.0008
+            }
+          ],
+          "warmup_step": 0.0008,
+          "warmup_trials": 1
+        },
+        {
+          "acceptance": 0.15,
+          "failure_rate": 0.0,
+          "h": 0.0032,
+          "warmup_acceptance": 0.89,
+          "warmup_history": [
+            {
+              "acceptance": 0.89,
+              "failure_rate": 0.0,
+              "h": 0.0008
+            }
+          ],
+          "warmup_step": 0.0008,
+          "warmup_trials": 1
+        },
+        {
+          "acceptance": 0.66,
+          "failure_rate": 0.0,
+          "h": 0.0013856406460551018,
+          "warmup_acceptance": 0.89,
+          "warmup_history": [
+            {
+              "acceptance": 0.89,
+              "failure_rate": 0.0,
+              "h": 0.0008
+            }
+          ],
+          "warmup_step": 0.0008,
+          "warmup_trials": 1
+        },
+        {
+          "acceptance": 0.705,
+          "failure_rate": 0.0,
+          "h": 0.0012894839181882504,
+          "warmup_acceptance": 0.89,
+          "warmup_history": [
+            {
+              "acceptance": 0.89,
+              "failure_rate": 0.0,
+              "h": 0.0008
+            }
+          ],
+          "warmup_step": 0.0008,
+          "warmup_trials": 1
+        },
+        {
+          "acceptance": 0.68,
+          "failure_rate": 0.0,
+          "h": 0.0013366979200537536,
+          "warmup_acceptance": 0.89,
+          "warmup_history": [
+            {
+              "acceptance": 0.89,
+              "failure_rate": 0.0,
+              "h": 0.0008
+            }
+          ],
+          "warmup_step": 0.0008,
+          "warmup_trials": 1
+        }
+      ],
+      "precompute_sec": 0.0006553339771926403,
+      "production_sec_total": 449.1197826251155,
+      "production_transitions_total": 60000,
+      "retained_draws_total": 20000,
+      "step_size": 0.0012894839181882504,
+      "time_per_1000_transitions_sec": 7.485329710418592,
+      "tuning_sec": 18.065538040944375
+    }
+  }
+}

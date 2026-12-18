@@ -1,0 +1,149 @@
+{
+  "S0_correct": {
+    "objective": 6.069632419930656,
+    "optimizer_success": true,
+    "kkt_min_eig_gradient": -1.0762997708327893e-08,
+    "kkt_complementarity": 2.79032332615554e-09,
+    "kkt_min_eig_W": 0.31938319193439135,
+    "kkt_certified": true,
+    "interior": true,
+    "lambda_min_by_edge": [
+      0.4918647376395693,
+      0.35111188886463873,
+      0.31938319193439135,
+      0.40862294765776613,
+      0.5292380854332983
+    ],
+    "lambda_min_target_edge": 0.4918647376395693,
+    "frob_dagger_minus_star": 2.1151659538180095e-08,
+    "q0_min_eig": 0.49999999999999944,
+    "noise": "gaussian",
+    "df": null
+  },
+  "S1_t10": {
+    "objective": 6.069632419930656,
+    "optimizer_success": true,
+    "kkt_min_eig_gradient": -1.0762997708327893e-08,
+    "kkt_complementarity": 2.79032332615554e-09,
+    "kkt_min_eig_W": 0.31938319193439135,
+    "kkt_certified": true,
+    "interior": true,
+    "lambda_min_by_edge": [
+      0.4918647376395693,
+      0.35111188886463873,
+      0.31938319193439135,
+      0.40862294765776613,
+      0.5292380854332983
+    ],
+    "lambda_min_target_edge": 0.4918647376395693,
+    "frob_dagger_minus_star": 2.1151659538180095e-08,
+    "q0_min_eig": 0.49999999999999944,
+    "noise": "t",
+    "df": 10.0
+  },
+  "S1_t5": {
+    "objective": 6.069632419930656,
+    "optimizer_success": true,
+    "kkt_min_eig_gradient": -1.0762997708327893e-08,
+    "kkt_complementarity": 2.79032332615554e-09,
+    "kkt_min_eig_W": 0.31938319193439135,
+    "kkt_certified": true,
+    "interior": true,
+    "lambda_min_by_edge": [
+      0.4918647376395693,
+      0.35111188886463873,
+      0.31938319193439135,
+      0.40862294765776613,
+      0.5292380854332983
+    ],
+    "lambda_min_target_edge": 0.4918647376395693,
+    "frob_dagger_minus_star": 2.1151659538180095e-08,
+    "q0_min_eig": 0.49999999999999944,
+    "noise": "t",
+    "df": 5.0
+  },
+  "S2_rep_mild": {
+    "objective": 7.765919996282484,
+    "optimizer_success": true,
+    "kkt_min_eig_gradient": -2.9475531558191205e-09,
+    "kkt_complementarity": 2.90543714130974e-09,
+    "kkt_min_eig_W": 9.454969709205563e-17,
+    "kkt_certified": true,
+    "interior": false,
+    "lambda_min_by_edge": [
+      9.454969709205563e-17,
+      0.3030835007681855,
+      0.3069438174481199,
+      0.40891652499592424,
+      0.5240873485078172
+    ],
+    "lambda_min_target_edge": 9.454969709205563e-17,
+    "frob_dagger_minus_star": 1.3565626937835027,
+    "q0_min_eig": 0.4999999999999994,
+    "noise": "gaussian",
+    "df": null
+  },
+  "S2_rep_severe": {
+    "objective": 9.384105765144705,
+    "optimizer_success": true,
+    "kkt_min_eig_gradient": -1.5468275180445746e-08,
+    "kkt_complementarity": 7.236086729811575e-09,
+    "kkt_min_eig_W": -5.775779511710016e-17,
+    "kkt_certified": true,
+    "interior": false,
+    "lambda_min_by_edge": [
+      -5.775779511710016e-17,
+      0.10526969497472378,
+      0.19351068563252646,
+      0.41131385974215656,
+      0.49253379362050254
+    ],
+    "lambda_min_target_edge": -5.775779511710016e-17,
+    "frob_dagger_minus_star": 1.4353043673810024,
+    "q0_min_eig": 0.2536847126637341,
+    "noise": "gaussian",
+    "df": null
+  },
+  "S3_edge_mild": {
+    "objective": 5.2187018379558126,
+    "optimizer_success": true,
+    "kkt_min_eig_gradient": -1.0854836431500736e-08,
+    "kkt_complementarity": 4.535338329432792e-09,
+    "kkt_min_eig_W": 0.3868750279980476,
+    "kkt_certified": true,
+    "interior": true,
+    "lambda_min_by_edge": [
+      0.534816047750787,
+      0.3868750279980476,
+      0.4106415957913431,
+      0.46839858134676576,
+      0.5315062066566746
+    ],
+    "lambda_min_target_edge": 0.534816047750787,
+    "frob_dagger_minus_star": 0.34602685095132335,
+    "q0_min_eig": 0.4999999999999996,
+    "noise": "gaussian",
+    "df": null
+  },
+  "S3_edge_severe": {
+    "objective": 4.319908254378285,
+    "optimizer_success": true,
+    "kkt_min_eig_gradient": -4.866117083140918e-09,
+    "kkt_complementarity": 4.73215451511505e-09,
+    "kkt_min_eig_W": 0.4285159382861988,
+    "kkt_certified": true,
+    "interior": true,
+    "lambda_min_by_edge": [
+      0.5850291402517531,
+      0.4285159382861988,
+      0.5139294349699216,
+      0.5264251909138256,
+      0.5314968421051417
+    ],
+    "lambda_min_target_edge": 0.5850291402517531,
+    "frob_dagger_minus_star": 0.7639867567946703,
+    "q0_min_eig": 0.499999999999999,
+    "noise": "gaussian",
+    "df": null
+  }
+}

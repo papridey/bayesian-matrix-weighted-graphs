@@ -1,0 +1,19 @@
+% Requires \usepackage{booktabs}
+\begin{table}[t]
+\centering
+\small
+\setlength{\tabcolsep}{4.5pt}
+\caption{End-to-end BMWG scalability on cycle graphs ($d=3$, $n=500$, $|E|=m$). Each of five seeds fits three independent contexts using four chains, 3,000 burn-in transitions, 5,000 retained draws per chain, and thinning by three. Time is mean $\pm$ sample SD across seeds. ESS/s is the mean across seeds and contexts of the minimum core-statistic ESS divided by production-chain time. Worst $\widehat R$ and minimum ESS range over all monitored global and selected edge-level diagnostics, seeds, and contexts. All numerical-failure rates were zero.}
+\label{tab:bmwg_scalability}
+\begin{tabular}{rrrrrrrc}
+\toprule
+$m$ & Par. & Time (min) & ESS/s & Max $\widehat R$ & Min ESS & Top-1 & FP \\
+\midrule
+5 & 30 & $2.61\pm0.01$ & 175.07 & 1.0021 & 3,072 & 5/5 & 0/20 \\
+10 & 60 & $5.10\pm0.04$ & 68.93 & 1.0016 & 1,376 & 5/5 & 0/45 \\
+20 & 120 & $10.37\pm0.12$ & 25.09 & 1.0026 & 2,517 & 5/5 & 0/95 \\
+50 & 300 & $28.92\pm0.20$ & 6.52 & 1.0065 & 974 & 5/5 & 0/245 \\
+100 & 600 & $80.82\pm17.30$ & 2.03 & 1.0064 & 656 & 5/5 & 0/495 \\
+\bottomrule
+\end{tabular}
+\end{table}

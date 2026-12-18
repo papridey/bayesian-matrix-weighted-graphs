@@ -1,0 +1,23 @@
+% Suggested paragraph at end of Section 4.1 or adjacent to the scalability results.
+% Includes existing monitored diagnostics, not an all-coordinate MCMC audit.
+\paragraph{End-to-end scalability.}
+We evaluate BMWG on cycle graphs with
+$m\in\{5,10,20,50,100\}$ nodes, $d=3$ variables per node, and
+$n=500$ observations per context. Each of five independent seeds
+uses one planted edge deformation of AIRM magnitude $D^\star=1$.
+The workflow fits baseline, deformed, and independent same-truth
+reference posteriors, using four ConeMALA chains per context, 3,000
+burn-in iterations, 5,000 retained draws, and thinning by three.
+All 25 experiments pass the prescribed global and selected edge-level
+sampling diagnostic gates; the maximum monitored split-$\widehat R$
+is 1.0065, the minimum monitored ESS is 656, and no numerical failures
+occur. The planted edge ranks first and passes the null-calibrated
+detection rule in every experiment, with no flagged unchanged edges
+among 900 comparisons. Across $m=5$ to $m=100$, mean full-workflow
+compute time rises from 2.61 to 80.82 minutes and average ESS/sec
+falls from 175.07 to 2.03 (Table~\ref{tab:bmwg_scalability} and
+Fig.~\ref{fig:bmwg_scalability}). Thus the method remains feasible
+under the tested fixed MCMC budget, while effective sampling throughput
+and dense-linear-algebra cost limit scaling to larger graphs. These
+measurements characterize bounded-degree cycle graphs; they do not
+establish dimension-independent efficiency or an improved asymptotic bound.

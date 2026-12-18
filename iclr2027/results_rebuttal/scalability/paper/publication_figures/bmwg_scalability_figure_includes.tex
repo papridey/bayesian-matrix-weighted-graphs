@@ -1,0 +1,24 @@
+% Requires \usepackage{graphicx}
+% Main-text figure. Adjust the path to match your LaTeX folder.
+\begin{figure}[t]
+\centering
+\includegraphics[width=\linewidth]{bmwg_scalability_main.pdf}
+\caption{End-to-end BMWG scalability on cycle graphs with $m\in\{5,10,20,50,100\}$, $d=3$, and $n=500$. (a) Total compute time for three context-specific posterior fits, including tuning, burn-in, MCMC, diagnostics, and geometric comparison. (b) Mean minimum core-statistic ESS per production second across contexts. Open markers are means over five independent seeds with one-SD error bars; faint points indicate individual seeds. Both vertical axes are logarithmic.}
+\label{fig:bmwg_scalability}
+\end{figure}
+
+% Appendix figure.
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.75\linewidth]{bmwg_scalability_compute.pdf}
+\caption{Per-evaluation and per-transition compute costs in milliseconds, averaged over five seeds. The full ConeMALA transition includes proposal generation and Metropolis--Hastings correction; a posterior evaluation computes the posterior value and gradient. Error bars show one sample SD.}
+\label{fig:bmwg_scalability_compute}
+\end{figure}
+
+% Optional appendix recovery figure.
+\begin{figure}[t]
+\centering
+\includegraphics[width=\linewidth]{bmwg_scalability_detection.pdf}
+\caption{Structural recovery in the graph-size experiment. The planted edge has true AIRM deformation magnitude $D^\star=1$. Dots are independent seeds and connecting curves show five-seed means. The detection decision uses the threshold $R_{e^\star}\geq0.95$. Distances are estimated from posterior mean edge matrices.}
+\label{fig:bmwg_scalability_detection}
+\end{figure}

@@ -1,0 +1,20 @@
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.DS_Store
+.venv/
+data/
+runs/
+*.npz
+*.npy
+*.mat
+*.rds
+*.RData
+*.Rhistory
+*.log
+# Large outputs from fresh main-paper runs (keep archived isotropic CSVs).
+results/experiment_A/controlled_structural_change_v2/
+results/experiment_A/native_competitor_comparison/
+results/experiment_B/
+results/experiment_C/
+results/experiment_D/

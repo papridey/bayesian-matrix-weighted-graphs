@@ -1,0 +1,20 @@
+PASS Table 2 MAP variability and coverage: 15 numerical entries at 2 decimal places
+PASS Table 2 posterior coverage: 3 numerical entries at 2 decimal places
+PASS 25 distinct scalability seed-size runs
+PASS all scalability gates; zero false positives
+PASS Table 4 time/ESS per second: 15 numerical entries at 2 decimal places
+PASS Table 4 worst Rhat: 5 numerical entries at 4 decimal places
+PASS Table 4 minimum ESS: 5 numerical entries at 0 decimal places
+PASS Table 4/5 counts
+PASS Table 5 evaluation/MH/geometry/detection: 20 numerical entries at 3 decimal places
+PASS 120 distinct isotropic conditions
+PASS Table 10 representation errors: 30 numerical entries at 3 decimal places
+PASS Table 11 matched wins
+PASS 120 matched MAP and posterior mean conditions, all MAP gates
+PASS Table 12 MAP and posterior mean: 36 numerical entries at 3 decimal places
+PASS 30 distinct prior combinations, all gates
+PASS Table 13 prior sensitivity: 36 numerical entries at 3 decimal places
+PASS 30 prior uncertainty datasets
+PASS Table 14 prior uncertainty: 30 numerical entries at 3 decimal places
+PASS original source hashes preserved
+All revision-table checks passed.

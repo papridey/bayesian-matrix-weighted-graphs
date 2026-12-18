@@ -1,0 +1,22 @@
+{
+  "nu": 10.0,
+  "psi_scale": 0.1,
+  "prior_mean": "I",
+  "n": 500,
+  "max_rhat": 1.0018580886160333,
+  "min_ess": 1579.141327185086,
+  "gate_pass": true,
+  "acceptances": [
+    0.706,
+    0.70425,
+    0.7005,
+    0.6955
+  ],
+  "numerical_failure_rates": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "runtime_seconds_production": 39.14410679205321
+}

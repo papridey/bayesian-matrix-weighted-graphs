@@ -1,0 +1,241 @@
+family,effect,seed,n,method,display_method,scope,changed_edge,changed_pair,rank_average_ties,auroc,auprc
+sparse,0.5,11,200,proposed_matrix_graph_ConeMALA,BMWG,known_6_edge_scaffold,Immune--Structural,"(0, 2)",2.0,0.8,0.5
+sparse,0.5,11,200,BMWG_isotropic,Isotropic BMWG,known_6_edge_scaffold,Immune--Structural,"(0, 2)",3.0,0.6,0.3333333333333333
+sparse,0.5,11,500,proposed_matrix_graph_ConeMALA,BMWG,known_6_edge_scaffold,Immune--Structural,"(0, 2)",1.0,1.0,1.0
+sparse,0.5,11,500,BMWG_isotropic,Isotropic BMWG,known_6_edge_scaffold,Immune--Structural,"(0, 2)",5.0,0.19999999999999996,0.2
+sparse,0.5,11,1000,proposed_matrix_graph_ConeMALA,BMWG,known_6_edge_scaffold,Immune--Structural,"(0, 2)",1.0,1.0,1.0
+sparse,0.5,11,1000,BMWG_isotropic,Isotropic BMWG,known_6_edge_scaffold,Immune--Structural,"(0, 2)",6.0,0.0,0.16666666666666666
+sparse,0.5,22,200,proposed_matrix_graph_ConeMALA,BMWG,known_6_edge_scaffold,Immune--Structural,"(0, 2)",1.0,1.0,1.0
+sparse,0.5,22,200,BMWG_isotropic,Isotropic BMWG,known_6_edge_scaffold,Immune--Structural,"(0, 2)",4.0,0.4,0.25
+sparse,0.5,22,500,proposed_matrix_graph_ConeMALA,BMWG,known_6_edge_scaffold,Immune--Structural,"(0, 2)",2.0,0.8,0.5
+sparse,0.5,22,500,BMWG_isotropic,Isotropic BMWG,known_6_edge_scaffold,Immune--Structural,"(0, 2)",5.0,0.19999999999999996,0.2
+sparse,0.5,22,1000,proposed_matrix_graph_ConeMALA,BMWG,known_6_edge_scaffold,Immune--Structural,"(0, 2)",1.0,1.0,1.0
+sparse,0.5,22,1000,BMWG_isotropic,Isotropic BMWG,known_6_edge_scaffold,Immune--Structural,"(0, 2)",1.0,1.0,1.0
+sparse,0.5,33,200,proposed_matrix_graph_ConeMALA,BMWG,known_6_edge_scaffold,Immune--Structural,"(0, 2)",4.0,0.4,0.25
+sparse,0.5,33,200,BMWG_isotropic,Isotropic BMWG,known_6_edge_scaffold,Immune--Structural,"(0, 2)",5.0,0.19999999999999996,0.2
+sparse,0.5,33,500,proposed_matrix_graph_ConeMALA,BMWG,known_6_edge_scaffold,Immune--Structural,"(0, 2)",1.0,1.0,1.0
+sparse,0.5,33,500,BMWG_isotropic,Isotropic BMWG,known_6_edge_scaffold,Immune--Structural,"(0, 2)",1.0,1.0,1.0
+sparse,0.5,33,1000,proposed_matrix_graph_ConeMALA,BMWG,known_6_edge_scaffold,Immune--Structural,"(0, 2)",1.0,1.0,1.0
+sparse,0.5,33,1000,BMWG_isotropic,Isotropic BMWG,known_6_edge_scaffold,Immune--Structural,"(0, 2)",1.0,1.0,1.0
+sparse,0.5,44,200,proposed_matrix_graph_ConeMALA,BMWG,known_6_edge_scaffold,Immune--Structural,"(0, 2)",1.0,1.0,1.0
+sparse,0.5,44,200,BMWG_isotropic,Isotropic BMWG,known_6_edge_scaffold,Immune--Structural,"(0, 2)",1.0,1.0,1.0
+sparse,0.5,44,500,proposed_matrix_graph_ConeMALA,BMWG,known_6_edge_scaffold,Immune--Structural,"(0, 2)",1.0,1.0,1.0
+sparse,0.5,44,500,BMWG_isotropic,Isotropic BMWG,known_6_edge_scaffold,Immune--Structural,"(0, 2)",1.0,1.0,1.0
+sparse,0.5,44,1000,proposed_matrix_graph_ConeMALA,BMWG,known_6_edge_scaffold,Immune--Structural,"(0, 2)",1.0,1.0,1.0
+sparse,0.5,44,1000,BMWG_isotropic,Isotropic BMWG,known_6_edge_scaffold,Immune--Structural,"(0, 2)",1.0,1.0,1.0
+sparse,0.5,55,200,proposed_matrix_graph_ConeMALA,BMWG,known_6_edge_scaffold,Immune--Structural,"(0, 2)",1.0,1.0,1.0
+sparse,0.5,55,200,BMWG_isotropic,Isotropic BMWG,known_6_edge_scaffold,Immune--Structural,"(0, 2)",3.0,0.6,0.3333333333333333
+sparse,0.5,55,500,proposed_matrix_graph_ConeMALA,BMWG,known_6_edge_scaffold,Immune--Structural,"(0, 2)",1.0,1.0,1.0
+sparse,0.5,55,500,BMWG_isotropic,Isotropic BMWG,known_6_edge_scaffold,Immune--Structural,"(0, 2)",1.0,1.0,1.0
+sparse,0.5,55,1000,proposed_matrix_graph_ConeMALA,BMWG,known_6_edge_scaffold,Immune--Structural,"(0, 2)",1.0,1.0,1.0
+sparse,0.5,55,1000,BMWG_isotropic,Isotropic BMWG,known_6_edge_scaffold,Immune--Structural,"(0, 2)",1.0,1.0,1.0
+sparse,0.75,11,200,proposed_matrix_graph_ConeMALA,BMWG,known_6_edge_scaffold,Immune--Structural,"(0, 2)",1.0,1.0,1.0
+sparse,0.75,11,200,BMWG_isotropic,Isotropic BMWG,known_6_edge_scaffold,Immune--Structural,"(0, 2)",1.0,1.0,1.0
+sparse,0.75,11,500,proposed_matrix_graph_ConeMALA,BMWG,known_6_edge_scaffold,Immune--Structural,"(0, 2)",1.0,1.0,1.0
+sparse,0.75,11,500,BMWG_isotropic,Isotropic BMWG,known_6_edge_scaffold,Immune--Structural,"(0, 2)",1.0,1.0,1.0
+sparse,0.75,11,1000,proposed_matrix_graph_ConeMALA,BMWG,known_6_edge_scaffold,Immune--Structural,"(0, 2)",1.0,1.0,1.0
+sparse,0.75,11,1000,BMWG_isotropic,Isotropic BMWG,known_6_edge_scaffold,Immune--Structural,"(0, 2)",1.0,1.0,1.0
+sparse,0.75,22,200,proposed_matrix_graph_ConeMALA,BMWG,known_6_edge_scaffold,Immune--Structural,"(0, 2)",1.0,1.0,1.0
+sparse,0.75,22,200,BMWG_isotropic,Isotropic BMWG,known_6_edge_scaffold,Immune--Structural,"(0, 2)",1.0,1.0,1.0
+sparse,0.75,22,500,proposed_matrix_graph_ConeMALA,BMWG,known_6_edge_scaffold,Immune--Structural,"(0, 2)",1.0,1.0,1.0
+sparse,0.75,22,500,BMWG_isotropic,Isotropic BMWG,known_6_edge_scaffold,Immune--Structural,"(0, 2)",2.0,0.8,0.5
+sparse,0.75,22,1000,proposed_matrix_graph_ConeMALA,BMWG,known_6_edge_scaffold,Immune--Structural,"(0, 2)",1.0,1.0,1.0
+sparse,0.75,22,1000,BMWG_isotropic,Isotropic BMWG,known_6_edge_scaffold,Immune--Structural,"(0, 2)",1.0,1.0,1.0
+sparse,0.75,33,200,proposed_matrix_graph_ConeMALA,BMWG,known_6_edge_scaffold,Immune--Structural,"(0, 2)",1.0,1.0,1.0
+sparse,0.75,33,200,BMWG_isotropic,Isotropic BMWG,known_6_edge_scaffold,Immune--Structural,"(0, 2)",3.0,0.6,0.3333333333333333
+sparse,0.75,33,500,proposed_matrix_graph_ConeMALA,BMWG,known_6_edge_scaffold,Immune--Structural,"(0, 2)",1.0,1.0,1.0
+sparse,0.75,33,500,BMWG_isotropic,Isotropic BMWG,known_6_edge_scaffold,Immune--Structural,"(0, 2)",1.0,1.0,1.0
+sparse,0.75,33,1000,proposed_matrix_graph_ConeMALA,BMWG,known_6_edge_scaffold,Immune--Structural,"(0, 2)",1.0,1.0,1.0
+sparse,0.75,33,1000,BMWG_isotropic,Isotropic BMWG,known_6_edge_scaffold,Immune--Structural,"(0, 2)",1.0,1.0,1.0
+sparse,0.75,44,200,proposed_matrix_graph_ConeMALA,BMWG,known_6_edge_scaffold,Immune--Structural,"(0, 2)",1.0,1.0,1.0
+sparse,0.75,44,200,BMWG_isotropic,Isotropic BMWG,known_6_edge_scaffold,Immune--Structural,"(0, 2)",1.0,1.0,1.0
+sparse,0.75,44,500,proposed_matrix_graph_ConeMALA,BMWG,known_6_edge_scaffold,Immune--Structural,"(0, 2)",1.0,1.0,1.0
+sparse,0.75,44,500,BMWG_isotropic,Isotropic BMWG,known_6_edge_scaffold,Immune--Structural,"(0, 2)",1.0,1.0,1.0
+sparse,0.75,44,1000,proposed_matrix_graph_ConeMALA,BMWG,known_6_edge_scaffold,Immune--Structural,"(0, 2)",1.0,1.0,1.0
+sparse,0.75,44,1000,BMWG_isotropic,Isotropic BMWG,known_6_edge_scaffold,Immune--Structural,"(0, 2)",1.0,1.0,1.0
+sparse,0.75,55,200,proposed_matrix_graph_ConeMALA,BMWG,known_6_edge_scaffold,Immune--Structural,"(0, 2)",1.0,1.0,1.0
+sparse,0.75,55,200,BMWG_isotropic,Isotropic BMWG,known_6_edge_scaffold,Immune--Structural,"(0, 2)",2.0,0.8,0.5
+sparse,0.75,55,500,proposed_matrix_graph_ConeMALA,BMWG,known_6_edge_scaffold,Immune--Structural,"(0, 2)",1.0,1.0,1.0
+sparse,0.75,55,500,BMWG_isotropic,Isotropic BMWG,known_6_edge_scaffold,Immune--Structural,"(0, 2)",1.0,1.0,1.0
+sparse,0.75,55,1000,proposed_matrix_graph_ConeMALA,BMWG,known_6_edge_scaffold,Immune--Structural,"(0, 2)",1.0,1.0,1.0
+sparse,0.75,55,1000,BMWG_isotropic,Isotropic BMWG,known_6_edge_scaffold,Immune--Structural,"(0, 2)",1.0,1.0,1.0
+sparse,1.0,11,200,proposed_matrix_graph_ConeMALA,BMWG,known_6_edge_scaffold,Immune--Structural,"(0, 2)",1.0,1.0,1.0
+sparse,1.0,11,200,BMWG_isotropic,Isotropic BMWG,known_6_edge_scaffold,Immune--Structural,"(0, 2)",1.0,1.0,1.0
+sparse,1.0,11,500,proposed_matrix_graph_ConeMALA,BMWG,known_6_edge_scaffold,Immune--Structural,"(0, 2)",1.0,1.0,1.0
+sparse,1.0,11,500,BMWG_isotropic,Isotropic BMWG,known_6_edge_scaffold,Immune--Structural,"(0, 2)",1.0,1.0,1.0
+sparse,1.0,11,1000,proposed_matrix_graph_ConeMALA,BMWG,known_6_edge_scaffold,Immune--Structural,"(0, 2)",1.0,1.0,1.0
+sparse,1.0,11,1000,BMWG_isotropic,Isotropic BMWG,known_6_edge_scaffold,Immune--Structural,"(0, 2)",1.0,1.0,1.0
+sparse,1.0,22,200,proposed_matrix_graph_ConeMALA,BMWG,known_6_edge_scaffold,Immune--Structural,"(0, 2)",1.0,1.0,1.0
+sparse,1.0,22,200,BMWG_isotropic,Isotropic BMWG,known_6_edge_scaffold,Immune--Structural,"(0, 2)",2.0,0.8,0.5
+sparse,1.0,22,500,proposed_matrix_graph_ConeMALA,BMWG,known_6_edge_scaffold,Immune--Structural,"(0, 2)",1.0,1.0,1.0
+sparse,1.0,22,500,BMWG_isotropic,Isotropic BMWG,known_6_edge_scaffold,Immune--Structural,"(0, 2)",2.0,0.8,0.5
+sparse,1.0,22,1000,proposed_matrix_graph_ConeMALA,BMWG,known_6_edge_scaffold,Immune--Structural,"(0, 2)",1.0,1.0,1.0
+sparse,1.0,22,1000,BMWG_isotropic,Isotropic BMWG,known_6_edge_scaffold,Immune--Structural,"(0, 2)",1.0,1.0,1.0
+sparse,1.0,33,200,proposed_matrix_graph_ConeMALA,BMWG,known_6_edge_scaffold,Immune--Structural,"(0, 2)",1.0,1.0,1.0
+sparse,1.0,33,200,BMWG_isotropic,Isotropic BMWG,known_6_edge_scaffold,Immune--Structural,"(0, 2)",3.0,0.6,0.3333333333333333
+sparse,1.0,33,500,proposed_matrix_graph_ConeMALA,BMWG,known_6_edge_scaffold,Immune--Structural,"(0, 2)",1.0,1.0,1.0
+sparse,1.0,33,500,BMWG_isotropic,Isotropic BMWG,known_6_edge_scaffold,Immune--Structural,"(0, 2)",1.0,1.0,1.0
+sparse,1.0,33,1000,proposed_matrix_graph_ConeMALA,BMWG,known_6_edge_scaffold,Immune--Structural,"(0, 2)",1.0,1.0,1.0
+sparse,1.0,33,1000,BMWG_isotropic,Isotropic BMWG,known_6_edge_scaffold,Immune--Structural,"(0, 2)",1.0,1.0,1.0
+sparse,1.0,44,200,proposed_matrix_graph_ConeMALA,BMWG,known_6_edge_scaffold,Immune--Structural,"(0, 2)",1.0,1.0,1.0
+sparse,1.0,44,200,BMWG_isotropic,Isotropic BMWG,known_6_edge_scaffold,Immune--Structural,"(0, 2)",2.0,0.8,0.5
+sparse,1.0,44,500,proposed_matrix_graph_ConeMALA,BMWG,known_6_edge_scaffold,Immune--Structural,"(0, 2)",1.0,1.0,1.0
+sparse,1.0,44,500,BMWG_isotropic,Isotropic BMWG,known_6_edge_scaffold,Immune--Structural,"(0, 2)",1.0,1.0,1.0
+sparse,1.0,44,1000,proposed_matrix_graph_ConeMALA,BMWG,known_6_edge_scaffold,Immune--Structural,"(0, 2)",1.0,1.0,1.0
+sparse,1.0,44,1000,BMWG_isotropic,Isotropic BMWG,known_6_edge_scaffold,Immune--Structural,"(0, 2)",1.0,1.0,1.0
+sparse,1.0,55,200,proposed_matrix_graph_ConeMALA,BMWG,known_6_edge_scaffold,Immune--Structural,"(0, 2)",1.0,1.0,1.0
+sparse,1.0,55,200,BMWG_isotropic,Isotropic BMWG,known_6_edge_scaffold,Immune--Structural,"(0, 2)",1.0,1.0,1.0
+sparse,1.0,55,500,proposed_matrix_graph_ConeMALA,BMWG,known_6_edge_scaffold,Immune--Structural,"(0, 2)",1.0,1.0,1.0
+sparse,1.0,55,500,BMWG_isotropic,Isotropic BMWG,known_6_edge_scaffold,Immune--Structural,"(0, 2)",1.0,1.0,1.0
+sparse,1.0,55,1000,proposed_matrix_graph_ConeMALA,BMWG,known_6_edge_scaffold,Immune--Structural,"(0, 2)",1.0,1.0,1.0
+sparse,1.0,55,1000,BMWG_isotropic,Isotropic BMWG,known_6_edge_scaffold,Immune--Structural,"(0, 2)",1.0,1.0,1.0
+sparse,1.5,11,200,proposed_matrix_graph_ConeMALA,BMWG,known_6_edge_scaffold,Immune--Structural,"(0, 2)",1.0,1.0,1.0
+sparse,1.5,11,200,BMWG_isotropic,Isotropic BMWG,known_6_edge_scaffold,Immune--Structural,"(0, 2)",1.0,1.0,1.0
+sparse,1.5,11,500,proposed_matrix_graph_ConeMALA,BMWG,known_6_edge_scaffold,Immune--Structural,"(0, 2)",1.0,1.0,1.0
+sparse,1.5,11,500,BMWG_isotropic,Isotropic BMWG,known_6_edge_scaffold,Immune--Structural,"(0, 2)",1.0,1.0,1.0
+sparse,1.5,11,1000,proposed_matrix_graph_ConeMALA,BMWG,known_6_edge_scaffold,Immune--Structural,"(0, 2)",1.0,1.0,1.0
+sparse,1.5,11,1000,BMWG_isotropic,Isotropic BMWG,known_6_edge_scaffold,Immune--Structural,"(0, 2)",1.0,1.0,1.0
+sparse,1.5,22,200,proposed_matrix_graph_ConeMALA,BMWG,known_6_edge_scaffold,Immune--Structural,"(0, 2)",1.0,1.0,1.0
+sparse,1.5,22,200,BMWG_isotropic,Isotropic BMWG,known_6_edge_scaffold,Immune--Structural,"(0, 2)",1.0,1.0,1.0
+sparse,1.5,22,500,proposed_matrix_graph_ConeMALA,BMWG,known_6_edge_scaffold,Immune--Structural,"(0, 2)",1.0,1.0,1.0
+sparse,1.5,22,500,BMWG_isotropic,Isotropic BMWG,known_6_edge_scaffold,Immune--Structural,"(0, 2)",1.0,1.0,1.0
+sparse,1.5,22,1000,proposed_matrix_graph_ConeMALA,BMWG,known_6_edge_scaffold,Immune--Structural,"(0, 2)",1.0,1.0,1.0
+sparse,1.5,22,1000,BMWG_isotropic,Isotropic BMWG,known_6_edge_scaffold,Immune--Structural,"(0, 2)",1.0,1.0,1.0
+sparse,1.5,33,200,proposed_matrix_graph_ConeMALA,BMWG,known_6_edge_scaffold,Immune--Structural,"(0, 2)",1.0,1.0,1.0
+sparse,1.5,33,200,BMWG_isotropic,Isotropic BMWG,known_6_edge_scaffold,Immune--Structural,"(0, 2)",3.0,0.6,0.3333333333333333
+sparse,1.5,33,500,proposed_matrix_graph_ConeMALA,BMWG,known_6_edge_scaffold,Immune--Structural,"(0, 2)",1.0,1.0,1.0
+sparse,1.5,33,500,BMWG_isotropic,Isotropic BMWG,known_6_edge_scaffold,Immune--Structural,"(0, 2)",1.0,1.0,1.0
+sparse,1.5,33,1000,proposed_matrix_graph_ConeMALA,BMWG,known_6_edge_scaffold,Immune--Structural,"(0, 2)",1.0,1.0,1.0
+sparse,1.5,33,1000,BMWG_isotropic,Isotropic BMWG,known_6_edge_scaffold,Immune--Structural,"(0, 2)",1.0,1.0,1.0
+sparse,1.5,44,200,proposed_matrix_graph_ConeMALA,BMWG,known_6_edge_scaffold,Immune--Structural,"(0, 2)",1.0,1.0,1.0
+sparse,1.5,44,200,BMWG_isotropic,Isotropic BMWG,known_6_edge_scaffold,Immune--Structural,"(0, 2)",1.0,1.0,1.0
+sparse,1.5,44,500,proposed_matrix_graph_ConeMALA,BMWG,known_6_edge_scaffold,Immune--Structural,"(0, 2)",1.0,1.0,1.0
+sparse,1.5,44,500,BMWG_isotropic,Isotropic BMWG,known_6_edge_scaffold,Immune--Structural,"(0, 2)",1.0,1.0,1.0
+sparse,1.5,44,1000,proposed_matrix_graph_ConeMALA,BMWG,known_6_edge_scaffold,Immune--Structural,"(0, 2)",1.0,1.0,1.0
+sparse,1.5,44,1000,BMWG_isotropic,Isotropic BMWG,known_6_edge_scaffold,Immune--Structural,"(0, 2)",1.0,1.0,1.0
+sparse,1.5,55,200,proposed_matrix_graph_ConeMALA,BMWG,known_6_edge_scaffold,Immune--Structural,"(0, 2)",1.0,1.0,1.0
+sparse,1.5,55,200,BMWG_isotropic,Isotropic BMWG,known_6_edge_scaffold,Immune--Structural,"(0, 2)",1.0,1.0,1.0
+sparse,1.5,55,500,proposed_matrix_graph_ConeMALA,BMWG,known_6_edge_scaffold,Immune--Structural,"(0, 2)",1.0,1.0,1.0
+sparse,1.5,55,500,BMWG_isotropic,Isotropic BMWG,known_6_edge_scaffold,Immune--Structural,"(0, 2)",2.0,0.8,0.5
+sparse,1.5,55,1000,proposed_matrix_graph_ConeMALA,BMWG,known_6_edge_scaffold,Immune--Structural,"(0, 2)",1.0,1.0,1.0
+sparse,1.5,55,1000,BMWG_isotropic,Isotropic BMWG,known_6_edge_scaffold,Immune--Structural,"(0, 2)",1.0,1.0,1.0
+orientation,0.5,11,200,proposed_matrix_graph_ConeMALA,BMWG,known_6_edge_scaffold,Epigenetic--Immune,"(0, 4)",1.0,1.0,1.0
+orientation,0.5,11,200,BMWG_isotropic,Isotropic BMWG,known_6_edge_scaffold,Epigenetic--Immune,"(0, 4)",2.0,0.8,0.5
+orientation,0.5,11,500,proposed_matrix_graph_ConeMALA,BMWG,known_6_edge_scaffold,Epigenetic--Immune,"(0, 4)",1.0,1.0,1.0
+orientation,0.5,11,500,BMWG_isotropic,Isotropic BMWG,known_6_edge_scaffold,Epigenetic--Immune,"(0, 4)",6.0,0.0,0.16666666666666666
+orientation,0.5,11,1000,proposed_matrix_graph_ConeMALA,BMWG,known_6_edge_scaffold,Epigenetic--Immune,"(0, 4)",2.0,0.8,0.5
+orientation,0.5,11,1000,BMWG_isotropic,Isotropic BMWG,known_6_edge_scaffold,Epigenetic--Immune,"(0, 4)",5.0,0.19999999999999996,0.2
+orientation,0.5,22,200,proposed_matrix_graph_ConeMALA,BMWG,known_6_edge_scaffold,Epigenetic--Immune,"(0, 4)",5.0,0.19999999999999996,0.2
+orientation,0.5,22,200,BMWG_isotropic,Isotropic BMWG,known_6_edge_scaffold,Epigenetic--Immune,"(0, 4)",4.0,0.4,0.25
+orientation,0.5,22,500,proposed_matrix_graph_ConeMALA,BMWG,known_6_edge_scaffold,Epigenetic--Immune,"(0, 4)",2.0,0.8,0.5
+orientation,0.5,22,500,BMWG_isotropic,Isotropic BMWG,known_6_edge_scaffold,Epigenetic--Immune,"(0, 4)",2.0,0.8,0.5
+orientation,0.5,22,1000,proposed_matrix_graph_ConeMALA,BMWG,known_6_edge_scaffold,Epigenetic--Immune,"(0, 4)",1.0,1.0,1.0
+orientation,0.5,22,1000,BMWG_isotropic,Isotropic BMWG,known_6_edge_scaffold,Epigenetic--Immune,"(0, 4)",3.0,0.6,0.3333333333333333
+orientation,0.5,33,200,proposed_matrix_graph_ConeMALA,BMWG,known_6_edge_scaffold,Epigenetic--Immune,"(0, 4)",1.0,1.0,1.0
+orientation,0.5,33,200,BMWG_isotropic,Isotropic BMWG,known_6_edge_scaffold,Epigenetic--Immune,"(0, 4)",4.0,0.4,0.25
+orientation,0.5,33,500,proposed_matrix_graph_ConeMALA,BMWG,known_6_edge_scaffold,Epigenetic--Immune,"(0, 4)",3.0,0.6,0.3333333333333333
+orientation,0.5,33,500,BMWG_isotropic,Isotropic BMWG,known_6_edge_scaffold,Epigenetic--Immune,"(0, 4)",4.0,0.4,0.25
+orientation,0.5,33,1000,proposed_matrix_graph_ConeMALA,BMWG,known_6_edge_scaffold,Epigenetic--Immune,"(0, 4)",2.0,0.8,0.5
+orientation,0.5,33,1000,BMWG_isotropic,Isotropic BMWG,known_6_edge_scaffold,Epigenetic--Immune,"(0, 4)",4.0,0.4,0.25
+orientation,0.5,44,200,proposed_matrix_graph_ConeMALA,BMWG,known_6_edge_scaffold,Epigenetic--Immune,"(0, 4)",4.0,0.4,0.25
+orientation,0.5,44,200,BMWG_isotropic,Isotropic BMWG,known_6_edge_scaffold,Epigenetic--Immune,"(0, 4)",4.0,0.4,0.25
+orientation,0.5,44,500,proposed_matrix_graph_ConeMALA,BMWG,known_6_edge_scaffold,Epigenetic--Immune,"(0, 4)",1.0,1.0,1.0
+orientation,0.5,44,500,BMWG_isotropic,Isotropic BMWG,known_6_edge_scaffold,Epigenetic--Immune,"(0, 4)",3.0,0.6,0.3333333333333333
+orientation,0.5,44,1000,proposed_matrix_graph_ConeMALA,BMWG,known_6_edge_scaffold,Epigenetic--Immune,"(0, 4)",1.0,1.0,1.0
+orientation,0.5,44,1000,BMWG_isotropic,Isotropic BMWG,known_6_edge_scaffold,Epigenetic--Immune,"(0, 4)",4.0,0.4,0.25
+orientation,0.5,55,200,proposed_matrix_graph_ConeMALA,BMWG,known_6_edge_scaffold,Epigenetic--Immune,"(0, 4)",2.0,0.8,0.5
+orientation,0.5,55,200,BMWG_isotropic,Isotropic BMWG,known_6_edge_scaffold,Epigenetic--Immune,"(0, 4)",2.0,0.8,0.5
+orientation,0.5,55,500,proposed_matrix_graph_ConeMALA,BMWG,known_6_edge_scaffold,Epigenetic--Immune,"(0, 4)",3.0,0.6,0.3333333333333333
+orientation,0.5,55,500,BMWG_isotropic,Isotropic BMWG,known_6_edge_scaffold,Epigenetic--Immune,"(0, 4)",2.0,0.8,0.5
+orientation,0.5,55,1000,proposed_matrix_graph_ConeMALA,BMWG,known_6_edge_scaffold,Epigenetic--Immune,"(0, 4)",1.0,1.0,1.0
+orientation,0.5,55,1000,BMWG_isotropic,Isotropic BMWG,known_6_edge_scaffold,Epigenetic--Immune,"(0, 4)",4.0,0.4,0.25
+orientation,0.75,11,200,proposed_matrix_graph_ConeMALA,BMWG,known_6_edge_scaffold,Epigenetic--Immune,"(0, 4)",1.0,1.0,1.0
+orientation,0.75,11,200,BMWG_isotropic,Isotropic BMWG,known_6_edge_scaffold,Epigenetic--Immune,"(0, 4)",4.0,0.4,0.25
+orientation,0.75,11,500,proposed_matrix_graph_ConeMALA,BMWG,known_6_edge_scaffold,Epigenetic--Immune,"(0, 4)",1.0,1.0,1.0
+orientation,0.75,11,500,BMWG_isotropic,Isotropic BMWG,known_6_edge_scaffold,Epigenetic--Immune,"(0, 4)",3.0,0.6,0.3333333333333333
+orientation,0.75,11,1000,proposed_matrix_graph_ConeMALA,BMWG,known_6_edge_scaffold,Epigenetic--Immune,"(0, 4)",1.0,1.0,1.0
+orientation,0.75,11,1000,BMWG_isotropic,Isotropic BMWG,known_6_edge_scaffold,Epigenetic--Immune,"(0, 4)",5.0,0.19999999999999996,0.2
+orientation,0.75,22,200,proposed_matrix_graph_ConeMALA,BMWG,known_6_edge_scaffold,Epigenetic--Immune,"(0, 4)",2.0,0.8,0.5
+orientation,0.75,22,200,BMWG_isotropic,Isotropic BMWG,known_6_edge_scaffold,Epigenetic--Immune,"(0, 4)",2.0,0.8,0.5
+orientation,0.75,22,500,proposed_matrix_graph_ConeMALA,BMWG,known_6_edge_scaffold,Epigenetic--Immune,"(0, 4)",1.0,1.0,1.0
+orientation,0.75,22,500,BMWG_isotropic,Isotropic BMWG,known_6_edge_scaffold,Epigenetic--Immune,"(0, 4)",1.0,1.0,1.0
+orientation,0.75,22,1000,proposed_matrix_graph_ConeMALA,BMWG,known_6_edge_scaffold,Epigenetic--Immune,"(0, 4)",1.0,1.0,1.0
+orientation,0.75,22,1000,BMWG_isotropic,Isotropic BMWG,known_6_edge_scaffold,Epigenetic--Immune,"(0, 4)",4.0,0.4,0.25
+orientation,0.75,33,200,proposed_matrix_graph_ConeMALA,BMWG,known_6_edge_scaffold,Epigenetic--Immune,"(0, 4)",2.0,0.8,0.5
+orientation,0.75,33,200,BMWG_isotropic,Isotropic BMWG,known_6_edge_scaffold,Epigenetic--Immune,"(0, 4)",2.0,0.8,0.5
+orientation,0.75,33,500,proposed_matrix_graph_ConeMALA,BMWG,known_6_edge_scaffold,Epigenetic--Immune,"(0, 4)",1.0,1.0,1.0
+orientation,0.75,33,500,BMWG_isotropic,Isotropic BMWG,known_6_edge_scaffold,Epigenetic--Immune,"(0, 4)",2.0,0.8,0.5
+orientation,0.75,33,1000,proposed_matrix_graph_ConeMALA,BMWG,known_6_edge_scaffold,Epigenetic--Immune,"(0, 4)",1.0,1.0,1.0
+orientation,0.75,33,1000,BMWG_isotropic,Isotropic BMWG,known_6_edge_scaffold,Epigenetic--Immune,"(0, 4)",2.0,0.8,0.5
+orientation,0.75,44,200,proposed_matrix_graph_ConeMALA,BMWG,known_6_edge_scaffold,Epigenetic--Immune,"(0, 4)",3.0,0.6,0.3333333333333333
+orientation,0.75,44,200,BMWG_isotropic,Isotropic BMWG,known_6_edge_scaffold,Epigenetic--Immune,"(0, 4)",6.0,0.0,0.16666666666666666
+orientation,0.75,44,500,proposed_matrix_graph_ConeMALA,BMWG,known_6_edge_scaffold,Epigenetic--Immune,"(0, 4)",1.0,1.0,1.0
+orientation,0.75,44,500,BMWG_isotropic,Isotropic BMWG,known_6_edge_scaffold,Epigenetic--Immune,"(0, 4)",3.0,0.6,0.3333333333333333
+orientation,0.75,44,1000,proposed_matrix_graph_ConeMALA,BMWG,known_6_edge_scaffold,Epigenetic--Immune,"(0, 4)",1.0,1.0,1.0
+orientation,0.75,44,1000,BMWG_isotropic,Isotropic BMWG,known_6_edge_scaffold,Epigenetic--Immune,"(0, 4)",1.0,1.0,1.0
+orientation,0.75,55,200,proposed_matrix_graph_ConeMALA,BMWG,known_6_edge_scaffold,Epigenetic--Immune,"(0, 4)",5.0,0.19999999999999996,0.2
+orientation,0.75,55,200,BMWG_isotropic,Isotropic BMWG,known_6_edge_scaffold,Epigenetic--Immune,"(0, 4)",5.0,0.19999999999999996,0.2
+orientation,0.75,55,500,proposed_matrix_graph_ConeMALA,BMWG,known_6_edge_scaffold,Epigenetic--Immune,"(0, 4)",1.0,1.0,1.0
+orientation,0.75,55,500,BMWG_isotropic,Isotropic BMWG,known_6_edge_scaffold,Epigenetic--Immune,"(0, 4)",2.0,0.8,0.5
+orientation,0.75,55,1000,proposed_matrix_graph_ConeMALA,BMWG,known_6_edge_scaffold,Epigenetic--Immune,"(0, 4)",1.0,1.0,1.0
+orientation,0.75,55,1000,BMWG_isotropic,Isotropic BMWG,known_6_edge_scaffold,Epigenetic--Immune,"(0, 4)",3.0,0.6,0.3333333333333333
+orientation,1.0,11,200,proposed_matrix_graph_ConeMALA,BMWG,known_6_edge_scaffold,Epigenetic--Immune,"(0, 4)",1.0,1.0,1.0
+orientation,1.0,11,200,BMWG_isotropic,Isotropic BMWG,known_6_edge_scaffold,Epigenetic--Immune,"(0, 4)",3.0,0.6,0.3333333333333333
+orientation,1.0,11,500,proposed_matrix_graph_ConeMALA,BMWG,known_6_edge_scaffold,Epigenetic--Immune,"(0, 4)",1.0,1.0,1.0
+orientation,1.0,11,500,BMWG_isotropic,Isotropic BMWG,known_6_edge_scaffold,Epigenetic--Immune,"(0, 4)",3.0,0.6,0.3333333333333333
+orientation,1.0,11,1000,proposed_matrix_graph_ConeMALA,BMWG,known_6_edge_scaffold,Epigenetic--Immune,"(0, 4)",1.0,1.0,1.0
+orientation,1.0,11,1000,BMWG_isotropic,Isotropic BMWG,known_6_edge_scaffold,Epigenetic--Immune,"(0, 4)",2.0,0.8,0.5
+orientation,1.0,22,200,proposed_matrix_graph_ConeMALA,BMWG,known_6_edge_scaffold,Epigenetic--Immune,"(0, 4)",1.0,1.0,1.0
+orientation,1.0,22,200,BMWG_isotropic,Isotropic BMWG,known_6_edge_scaffold,Epigenetic--Immune,"(0, 4)",6.0,0.0,0.16666666666666666
+orientation,1.0,22,500,proposed_matrix_graph_ConeMALA,BMWG,known_6_edge_scaffold,Epigenetic--Immune,"(0, 4)",1.0,1.0,1.0
+orientation,1.0,22,500,BMWG_isotropic,Isotropic BMWG,known_6_edge_scaffold,Epigenetic--Immune,"(0, 4)",6.0,0.0,0.16666666666666666
+orientation,1.0,22,1000,proposed_matrix_graph_ConeMALA,BMWG,known_6_edge_scaffold,Epigenetic--Immune,"(0, 4)",1.0,1.0,1.0
+orientation,1.0,22,1000,BMWG_isotropic,Isotropic BMWG,known_6_edge_scaffold,Epigenetic--Immune,"(0, 4)",5.0,0.19999999999999996,0.2
+orientation,1.0,33,200,proposed_matrix_graph_ConeMALA,BMWG,known_6_edge_scaffold,Epigenetic--Immune,"(0, 4)",1.0,1.0,1.0
+orientation,1.0,33,200,BMWG_isotropic,Isotropic BMWG,known_6_edge_scaffold,Epigenetic--Immune,"(0, 4)",5.0,0.19999999999999996,0.2
+orientation,1.0,33,500,proposed_matrix_graph_ConeMALA,BMWG,known_6_edge_scaffold,Epigenetic--Immune,"(0, 4)",1.0,1.0,1.0
+orientation,1.0,33,500,BMWG_isotropic,Isotropic BMWG,known_6_edge_scaffold,Epigenetic--Immune,"(0, 4)",1.0,1.0,1.0
+orientation,1.0,33,1000,proposed_matrix_graph_ConeMALA,BMWG,known_6_edge_scaffold,Epigenetic--Immune,"(0, 4)",1.0,1.0,1.0
+orientation,1.0,33,1000,BMWG_isotropic,Isotropic BMWG,known_6_edge_scaffold,Epigenetic--Immune,"(0, 4)",2.0,0.8,0.5
+orientation,1.0,44,200,proposed_matrix_graph_ConeMALA,BMWG,known_6_edge_scaffold,Epigenetic--Immune,"(0, 4)",1.0,1.0,1.0
+orientation,1.0,44,200,BMWG_isotropic,Isotropic BMWG,known_6_edge_scaffold,Epigenetic--Immune,"(0, 4)",5.0,0.19999999999999996,0.2
+orientation,1.0,44,500,proposed_matrix_graph_ConeMALA,BMWG,known_6_edge_scaffold,Epigenetic--Immune,"(0, 4)",1.0,1.0,1.0
+orientation,1.0,44,500,BMWG_isotropic,Isotropic BMWG,known_6_edge_scaffold,Epigenetic--Immune,"(0, 4)",1.0,1.0,1.0
+orientation,1.0,44,1000,proposed_matrix_graph_ConeMALA,BMWG,known_6_edge_scaffold,Epigenetic--Immune,"(0, 4)",1.0,1.0,1.0
+orientation,1.0,44,1000,BMWG_isotropic,Isotropic BMWG,known_6_edge_scaffold,Epigenetic--Immune,"(0, 4)",6.0,0.0,0.16666666666666666
+orientation,1.0,55,200,proposed_matrix_graph_ConeMALA,BMWG,known_6_edge_scaffold,Epigenetic--Immune,"(0, 4)",3.0,0.6,0.3333333333333333
+orientation,1.0,55,200,BMWG_isotropic,Isotropic BMWG,known_6_edge_scaffold,Epigenetic--Immune,"(0, 4)",5.0,0.19999999999999996,0.2
+orientation,1.0,55,500,proposed_matrix_graph_ConeMALA,BMWG,known_6_edge_scaffold,Epigenetic--Immune,"(0, 4)",2.0,0.8,0.5
+orientation,1.0,55,500,BMWG_isotropic,Isotropic BMWG,known_6_edge_scaffold,Epigenetic--Immune,"(0, 4)",1.0,1.0,1.0
+orientation,1.0,55,1000,proposed_matrix_graph_ConeMALA,BMWG,known_6_edge_scaffold,Epigenetic--Immune,"(0, 4)",1.0,1.0,1.0
+orientation,1.0,55,1000,BMWG_isotropic,Isotropic BMWG,known_6_edge_scaffold,Epigenetic--Immune,"(0, 4)",1.0,1.0,1.0
+orientation,1.5,11,200,proposed_matrix_graph_ConeMALA,BMWG,known_6_edge_scaffold,Epigenetic--Immune,"(0, 4)",1.0,1.0,1.0
+orientation,1.5,11,200,BMWG_isotropic,Isotropic BMWG,known_6_edge_scaffold,Epigenetic--Immune,"(0, 4)",6.0,0.0,0.16666666666666666
+orientation,1.5,11,500,proposed_matrix_graph_ConeMALA,BMWG,known_6_edge_scaffold,Epigenetic--Immune,"(0, 4)",1.0,1.0,1.0
+orientation,1.5,11,500,BMWG_isotropic,Isotropic BMWG,known_6_edge_scaffold,Epigenetic--Immune,"(0, 4)",4.0,0.4,0.25
+orientation,1.5,11,1000,proposed_matrix_graph_ConeMALA,BMWG,known_6_edge_scaffold,Epigenetic--Immune,"(0, 4)",1.0,1.0,1.0
+orientation,1.5,11,1000,BMWG_isotropic,Isotropic BMWG,known_6_edge_scaffold,Epigenetic--Immune,"(0, 4)",5.0,0.19999999999999996,0.2
+orientation,1.5,22,200,proposed_matrix_graph_ConeMALA,BMWG,known_6_edge_scaffold,Epigenetic--Immune,"(0, 4)",1.0,1.0,1.0
+orientation,1.5,22,200,BMWG_isotropic,Isotropic BMWG,known_6_edge_scaffold,Epigenetic--Immune,"(0, 4)",5.0,0.19999999999999996,0.2
+orientation,1.5,22,500,proposed_matrix_graph_ConeMALA,BMWG,known_6_edge_scaffold,Epigenetic--Immune,"(0, 4)",1.0,1.0,1.0
+orientation,1.5,22,500,BMWG_isotropic,Isotropic BMWG,known_6_edge_scaffold,Epigenetic--Immune,"(0, 4)",5.0,0.19999999999999996,0.2
+orientation,1.5,22,1000,proposed_matrix_graph_ConeMALA,BMWG,known_6_edge_scaffold,Epigenetic--Immune,"(0, 4)",1.0,1.0,1.0
+orientation,1.5,22,1000,BMWG_isotropic,Isotropic BMWG,known_6_edge_scaffold,Epigenetic--Immune,"(0, 4)",3.0,0.6,0.3333333333333333
+orientation,1.5,33,200,proposed_matrix_graph_ConeMALA,BMWG,known_6_edge_scaffold,Epigenetic--Immune,"(0, 4)",1.0,1.0,1.0
+orientation,1.5,33,200,BMWG_isotropic,Isotropic BMWG,known_6_edge_scaffold,Epigenetic--Immune,"(0, 4)",3.0,0.6,0.3333333333333333
+orientation,1.5,33,500,proposed_matrix_graph_ConeMALA,BMWG,known_6_edge_scaffold,Epigenetic--Immune,"(0, 4)",1.0,1.0,1.0
+orientation,1.5,33,500,BMWG_isotropic,Isotropic BMWG,known_6_edge_scaffold,Epigenetic--Immune,"(0, 4)",2.0,0.8,0.5
+orientation,1.5,33,1000,proposed_matrix_graph_ConeMALA,BMWG,known_6_edge_scaffold,Epigenetic--Immune,"(0, 4)",1.0,1.0,1.0
+orientation,1.5,33,1000,BMWG_isotropic,Isotropic BMWG,known_6_edge_scaffold,Epigenetic--Immune,"(0, 4)",2.0,0.8,0.5
+orientation,1.5,44,200,proposed_matrix_graph_ConeMALA,BMWG,known_6_edge_scaffold,Epigenetic--Immune,"(0, 4)",1.0,1.0,1.0
+orientation,1.5,44,200,BMWG_isotropic,Isotropic BMWG,known_6_edge_scaffold,Epigenetic--Immune,"(0, 4)",2.0,0.8,0.5
+orientation,1.5,44,500,proposed_matrix_graph_ConeMALA,BMWG,known_6_edge_scaffold,Epigenetic--Immune,"(0, 4)",1.0,1.0,1.0
+orientation,1.5,44,500,BMWG_isotropic,Isotropic BMWG,known_6_edge_scaffold,Epigenetic--Immune,"(0, 4)",1.0,1.0,1.0
+orientation,1.5,44,1000,proposed_matrix_graph_ConeMALA,BMWG,known_6_edge_scaffold,Epigenetic--Immune,"(0, 4)",1.0,1.0,1.0
+orientation,1.5,44,1000,BMWG_isotropic,Isotropic BMWG,known_6_edge_scaffold,Epigenetic--Immune,"(0, 4)",1.0,1.0,1.0
+orientation,1.5,55,200,proposed_matrix_graph_ConeMALA,BMWG,known_6_edge_scaffold,Epigenetic--Immune,"(0, 4)",1.0,1.0,1.0
+orientation,1.5,55,200,BMWG_isotropic,Isotropic BMWG,known_6_edge_scaffold,Epigenetic--Immune,"(0, 4)",4.0,0.4,0.25
+orientation,1.5,55,500,proposed_matrix_graph_ConeMALA,BMWG,known_6_edge_scaffold,Epigenetic--Immune,"(0, 4)",1.0,1.0,1.0
+orientation,1.5,55,500,BMWG_isotropic,Isotropic BMWG,known_6_edge_scaffold,Epigenetic--Immune,"(0, 4)",5.0,0.19999999999999996,0.2
+orientation,1.5,55,1000,proposed_matrix_graph_ConeMALA,BMWG,known_6_edge_scaffold,Epigenetic--Immune,"(0, 4)",1.0,1.0,1.0
+orientation,1.5,55,1000,BMWG_isotropic,Isotropic BMWG,known_6_edge_scaffold,Epigenetic--Immune,"(0, 4)",6.0,0.0,0.16666666666666666

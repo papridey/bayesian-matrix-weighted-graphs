@@ -1,0 +1,52 @@
+{
+  "version": "BMWG-misspecification-v1.3",
+  "args": {
+    "profile": "paper",
+    "scenarios": "S0_correct,S1_t10,S1_t5,S2_rep_mild,S2_rep_severe,S3_edge_mild,S3_edge_severe",
+    "m": 5,
+    "d": 3,
+    "rho": 0.5,
+    "nu": 5.0,
+    "truth_seed": 11,
+    "data_seed": 2027,
+    "map_starts": 2,
+    "maxiter": 3000,
+    "grad_tol": 0.001,
+    "step_size_at_500": 0.0032,
+    "max_rhat": 1.05,
+    "min_ess": 400,
+    "boundary_thin_mult": 1,
+    "skip_posterior": false,
+    "output_dir": "results_rebuttal/misspecification",
+    "sizes": [
+      250,
+      500,
+      1000,
+      2000
+    ],
+    "map_reps": 200,
+    "post_sizes": [
+      500,
+      2000
+    ],
+    "post_reps": 30,
+    "post_scenarios": [
+      "S0_correct",
+      "S1_t5",
+      "S2_rep_severe",
+      "S3_edge_severe"
+    ],
+    "chains": 4,
+    "burn_in": 2000,
+    "retained": 2000,
+    "thin": 2,
+    "pilot_burn": 600,
+    "pilot_retained": 200
+  },
+  "elapsed_sec": 4475.800521041965,
+  "python": "3.12.4",
+  "platform": "macOS-26.7.1-arm64-arm-64bit",
+  "numpy": "2.2.6",
+  "scipy": "1.16.2",
+  "core_sha256": "e179608a6db107b52bab46f682e07dbb562bed5befe73159985dd330bf0354f2"
+}

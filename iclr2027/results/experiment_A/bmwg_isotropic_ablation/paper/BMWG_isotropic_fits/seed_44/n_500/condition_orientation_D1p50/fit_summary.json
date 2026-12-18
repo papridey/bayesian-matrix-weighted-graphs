@@ -1,0 +1,23 @@
+{
+  "signature": {
+    "model": "BMWG_isotropic",
+    "seed": 44,
+    "n": 500,
+    "condition": "orientation_D1p50",
+    "rho": 0.5,
+    "nu": 5.0,
+    "psi_scale": 0.2,
+    "n_chains": 4,
+    "burn_in": 2000,
+    "retained": 4000,
+    "thin": 5,
+    "step_size": 0.0032,
+    "prior": "Gamma(nu/2, scale=2*psi_scale); mean=nu*psi_scale"
+  },
+  "max_rank_split_rhat": 1.0004443581859574,
+  "min_ess": 8562.469828029092,
+  "acceptance_mean": 0.5756625,
+  "burn_acceptance_mean": 0.57575,
+  "max_numerical_failure_rate": 0.0,
+  "gate_pass": true
+}

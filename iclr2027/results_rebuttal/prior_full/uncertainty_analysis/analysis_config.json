@@ -1,0 +1,11 @@
+{
+  "source_csv": "results_rebuttal/prior_full/per_condition.csv",
+  "prior_root": "results_rebuttal/prior_full",
+  "data_root": "results/experiment_A/controlled_structural_change_v2/paper",
+  "pairs_max": 8000,
+  "sign_tolerance": 0.05,
+  "independent_pairing": true,
+  "credible_interval": "equal-tailed 90%",
+  "detection_rule_evaluated": false,
+  "caveat": "Needs separately refitted null-repeat posteriors per nu to assess R_e(c)."
+}
