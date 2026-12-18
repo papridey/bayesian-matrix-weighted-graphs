@@ -1,355 +1,73 @@
 # Bayesian Matrix-Weighted Graphs (BMWG)
 
-Code and reproducibility resources accompanying:
+Research code and reproducibility resources accompanying:
 
 **Papri Dey.**  
-[Bayesian Matrix-Weighted Graphs for Context-Dependent Multivariate Relationships](https://openreview.net/forum?id=RhBMJ6DiHi).  
-International Conference on Learning Representations
-(**ICLR 2027**), accepted.
+*Bayesian Matrix-Weighted Graphs for Context-Dependent Multivariate Relationships.*  
+International Conference on Learning Representations (**ICLR 2027**), accepted.
 
-[OpenReview](https://openreview.net/forum?id=RhBMJ6DiHi) |
-[arXiv](https://arxiv.org/abs/2609.08055)
-Code and processed outputs accompanying
-
+[OpenReview](https://openreview.net/forum?id=RhBMJ6DiHi) | [arXiv:2609.08055](https://arxiv.org/abs/2609.08055) | [ICLR 2027 reproducibility package](https://github.com/papridey/bayesian-matrix-weighted-graphs/tree/main/iclr2027)
 
 ## Overview
 
-Many scientific graphs associate several variables with each node, so a single
-scalar edge weight may not adequately describe a multivariate relationship.
-This repository implements a **Bayesian matrix-weighted graph (BMWG)** framework
-in which graph edges carry symmetric positive-definite (SPD) weights.
+Bayesian matrix-weighted graphs (BMWG) model multivariate relationships using symmetric positive-definite matrix-valued edge weights. Unlike scalar-weighted graphs, they describe how interactions vary across directions in feature space and how those interactions change across contexts.
 
-The accompanying paper studies three related questions:
+The framework combines Bayesian graph inference, affine-invariant Riemannian geometry for measuring edge changes, generalized eigenvalue analysis for identifying directional changes, and same-truth references for distinguishing structural change from finite-sample variation. Posterior sampling uses the geometry-aware ConeMALA algorithm.
 
-1. **Deformation magnitude:** how much does an edge change across contexts?
-2. **Deformation direction:** which multivariate directions strengthen or weaken?
-3. **Structural incompatibility:** how incompatible is a new observation with a
-   frozen reference graph?
+The paper evaluates the framework through controlled numerical experiments and applications to Meteostat weather observations and TCGA-BRCA gene-expression data.
 
-Posterior deformation magnitude is quantified using affine-invariant
-Riemannian geometry. Generalized eigenvalues provide signed directional
-changes, and split-conformal calibration is used for observation-level
-structural incompatibility.
+## ICLR 2027 reproducibility package
 
-**ConeMALA** is the geometry-aware MCMC inference engine used to obtain
-posterior samples for the BMWG model. The BMWG statistical framework,
-posterior deformation analysis, fixed-map construction, and calibrated
-incompatibility analysis are the focus of this repository.
+**Start with the [detailed ICLR 2027 instructions](https://github.com/papridey/bayesian-matrix-weighted-graphs/blob/main/iclr2027/README.md).** The `iclr2027/` directory contains the revised implementation, experimental scripts, selected archived outputs, and manuscript figures.
 
-## Related Work: ConeMALA
+The package covers controlled recovery and baseline comparisons, scalability, model misspecification, isotropic and MAP ablations, prior sensitivity, and posterior uncertainty. The detailed instructions map experiments to the accepted manuscript and identify the data or additional runs needed for full reproduction.
 
-The geometry-aware posterior sampler used in BMWG
-is described in the following companion paper:
+## Quick start
 
-> Papri Dey.  
-> *Geometry-Aware Langevin Sampling for Matrix-Valued Graph Learning.*  
-> arXiv:2603.24913, 2026.
-
-## Repository structure
-
-```text
-bayesian-matrix-weighted-graphs/
-│
-├── README.md
-├── LICENSE
-├── CITATION.cff
-├── DATA.md
-├── requirements.txt
-├── .gitignore
-│
-├── src/
-│   ├── gene_module_conemala_core.py
-│   ├── scaffold_orbits.py
-│   ├── scalar_edge_conemala.py
-│   ├── scalar_edge_maps.py
-│   └── tcga_brca_data.py
-│
-├── experiments/
-│   ├── controlled_change/
-│   ├── core_validation/
-│   ├── meteostat/
-│   └── tcga/
-│
-├── notebooks/
-│   ├── 01_tcga_validation.ipynb
-│   ├── 03_meteostat_context_geometry.ipynb
-│   ├── 04_tcga_context_geometry.ipynb
-│   ├── 04_tcga_scalar_edge_geometry.ipynb
-│   └── 05_native_method_comparison.ipynb
-│
-├── results/
-│   ├── controlled_change/
-│   │   ├── structural_resolution/
-│   │   └── native_competitor_comparison/
-│   │
-│   ├── meteostat/
-│   │   ├── context_geometry/
-│   │   └── ood_detection/
-│   │
-│   └── tcga/
-│       ├── edge_maps/
-│       ├── population_k5/
-│       ├── topology_sensitivity/
-│       ├── centering_sensitivity/
-│       ├── patient_crossfit/
-│       ├── five_score_ablation/
-│       └── posterior_predictive/
-│
-├── figures/
-│
-└── docs/
-    └── reproducibility.md
-```
-
-## Installation
-
-The code was developed using Python 3.12.
-
-Clone the repository and move to the repository root:
+Clone the repository and use the ICLR 2027 environment:
 
 ```bash
-git clone https://github.com/<YOUR_GITHUB_USERNAME>/bayesian-matrix-valued-graphs.git
-cd bayesian-matrix-valued-graphs
-```
+git clone https://github.com/papridey/bayesian-matrix-weighted-graphs.git
+cd bayesian-matrix-weighted-graphs/iclr2027
 
-Create a virtual environment:
-
-```bash
 python3 -m venv .venv
 source .venv/bin/activate
+python -m pip install -r requirements.txt
+
+export PYTHONPATH="$PWD/src"
+export MPLBACKEND=Agg
+
+python tests/verify_reported_tables.py
 ```
 
-Upgrade `pip` and install the required packages:
+The verification script checks the archived numerical summaries for Tables 2, 4, 5, and 10–14 at the precision reported in the paper. See the [validation report](https://github.com/papridey/bayesian-matrix-weighted-graphs/blob/main/iclr2027/validation.txt) for the recorded checks.
 
-```bash
-python -m pip install --upgrade pip
-pip install -r requirements.txt
-```
+This validation is not a full independent rerun of the experiments. Some full-scale runs require additional data, original posterior samples, or substantial computational resources. See the detailed instructions for the scope and limitations of the archived results, as well as commands for rerunning the experiments.
 
-On Windows, activate the environment using
+## Repository organization
 
-```bash
-.venv\Scripts\activate
-```
+| Directory | Contents |
+| --- | --- |
+| [`iclr2027/`](https://github.com/papridey/bayesian-matrix-weighted-graphs/tree/main/iclr2027) | Revised implementation and accepted-paper reproducibility package |
+| [`src/`](https://github.com/papridey/bayesian-matrix-weighted-graphs/tree/main/src) | Earlier core implementation |
+| [`experiments/`](https://github.com/papridey/bayesian-matrix-weighted-graphs/tree/main/experiments) | Earlier experimental workflows |
+| [`notebooks/`](https://github.com/papridey/bayesian-matrix-weighted-graphs/tree/main/notebooks) | Earlier analysis notebooks |
+| [`results/`](https://github.com/papridey/bayesian-matrix-weighted-graphs/tree/main/results) | Earlier processed results |
+| [`figures/`](https://github.com/papridey/bayesian-matrix-weighted-graphs/tree/main/figures) | Earlier figures |
+| [`docs/`](https://github.com/papridey/bayesian-matrix-weighted-graphs/tree/main/docs) | Supplementary documentation |
 
-All experiment commands should be run from the repository root.
+The earlier implementation and its artifacts are retained for historical reproducibility. Consult the [earlier reproducibility documentation](https://github.com/papridey/bayesian-matrix-weighted-graphs/blob/main/docs/reproducibility.md) when working with those files. For the accepted paper, use the instructions and dependencies within `iclr2027/`.
 
-## Running the experiments
+## Related work
 
-The public experiment entry points are organized by scientific study:
+The geometry-aware posterior sampling algorithm is described separately in:
 
-```text
-experiments/controlled_change/
-experiments/meteostat/
-experiments/tcga/
-```
-
-The paper-profile scripts use the command-line option
-
-```bash
---profile paper
-```
-
-where supported.
-
-For example, the primary TCGA K5 population analysis is run as
-
-```bash
-python experiments/tcga/run_experiment_C_scalar_k5_er.py --profile paper
-```
-
-and the TCGA centering-sensitivity analysis is run as
-
-```bash
-python experiments/tcga/run_experiment_C_scalar_centering.py --profile paper
-```
-
-The complete mapping from experiment scripts to result directories, figures,
-tables, and numerical checks is provided in
-
-```text
-docs/reproducibility.md
-```
-
-The processed paper-facing outputs are stored under
-
-```text
-results/
-```
-
-## Main experiments
-
-### Controlled structural-resolution study
-
-The controlled study uses five modules of dimension three and evaluates two
-families of planted structural change:
-
-- sparse directional deformation;
-- orientation deformation that preserves ordinary eigenvalues.
-
-An independently generated same-truth dataset provides the finite-sample
-no-change reference.
-
-Processed results:
-
-```text
-results/controlled_change/structural_resolution/
-results/controlled_change/native_competitor_comparison/
-```
-
-These directories support Figures 1, 2, 7, and 8 and Tables 1--5.
-
-### Meteostat spatial geometry
-
-The Meteostat study uses eight Bay Area weather stations and four variables:
-
-- temperature,
-- relative humidity,
-- wind speed,
-- pressure.
-
-The analysis compares raw, anomaly, 12-hour innovation, regime-specific, and
-season-specific spatial graph geometries.
-
-Processed results:
-
-```text
-results/meteostat/context_geometry/
-results/meteostat/ood_detection/
-```
-
-These directories support Figures 3--4 and Tables 6--9.
-
-### TCGA-BRCA population analysis
-
-The TCGA analysis uses 15 genes organized into five three-gene groups:
-
-- **Immune:** `CD8A`, `GZMB`, `STAT1`
-- **Metabolic:** `HK2`, `PKM`, `LDHA`
-- **Structural/EMT:** `COL1A1`, `FN1`, `VIM`
-- **Signalling:** `EGFR`, `MAPK1`, `MYC`
-- **Epigenetic:** `DNMT1`, `EZH2`, `HDAC1`
-
-For every module pair, a regularized CCA direction is learned without using
-ER labels and is then frozen before ER-specific posterior inference.
-
-Processed results:
-
-```text
-results/tcga/edge_maps/
-results/tcga/population_k5/
-results/tcga/topology_sensitivity/
-results/tcga/centering_sensitivity/
-```
-
-These directories support Figures 5, 6, and 9, Table 10, and the fixed-map
-identifiability audit.
-
-### TCGA-BRCA patient-level analysis
-
-Patient-level structural incompatibility is evaluated using five-fold
-out-of-fold cross-fitting.
-
-Processed results:
-
-```text
-results/tcga/patient_crossfit/
-results/tcga/five_score_ablation/
-results/tcga/posterior_predictive/
-```
-
-These directories support Tables 11--14 and Figure 10.
-
-## Frozen-map identifiability audit
-
-For the ten exact scalar CCA edge maps used in the TCGA-BRCA analysis, the
-fixed-map identifiability matrix satisfies
-
-```text
-shape(M)                  = 120 x 10
-rank(M)                   = 10
-smallest singular value   = 1.335
-condition number          ≈ 3.10
-```
-
-The archived audit is stored under
-
-```text
-results/tcga/edge_maps/
-```
-
-## Data availability
-
-### TCGA-BRCA
-
-TCGA-BRCA expression data are obtained through the UCSC Xena platform.
-
-Raw TCGA data are not redistributed in this repository. The released code and
-processed artifacts record the source cohort, gene list, normalization rule,
-CCA regularization, frozen edge maps, and patient-level cross-fitting
-configuration.
-
-### Meteostat
-
-Weather observations are obtained from Meteostat.
-
-Raw Meteostat observations are not redistributed here. The experiment code
-records station identifiers, the 2023 observation window, three-hour
-aggregation, support transforms, chronological splitting, climatology
-construction, and geographic graph construction.
-
-See `DATA.md` for details.
-
-## Processed results
-
-Small CSV, JSON, and selected NPZ artifacts needed to inspect and reproduce
-paper figures, tables, diagnostics, and numerical audits are included under
-`results/`.
-
-Large posterior-chain arrays, temporary caches, pilot runs, smoke tests, and
-superseded development outputs are intentionally excluded.
-
-## Notebooks
-
-The notebooks provide paper-facing validation and inspection workflows:
-
-```text
-notebooks/01_tcga_validation.ipynb
-notebooks/03_meteostat_context_geometry.ipynb
-notebooks/04_tcga_context_geometry.ipynb
-notebooks/04_tcga_scalar_edge_geometry.ipynb
-notebooks/05_native_method_comparison.ipynb
-```
-
-The experiment scripts should be regarded as the primary reproduction entry
-points; the notebooks provide an additional transparent inspection layer.
-
-## Reproducibility
-
-See
-
-```text
-docs/reproducibility.md
-```
-
-for:
-
-- experiment-to-result mappings;
-- figure and table mappings;
-- expected numerical checks;
-- TCGA frozen-map audits;
-- information about excluded development artifacts.
+Papri Dey. [Geometry-Aware Langevin Sampling for Matrix-Valued Graph Learning](https://arxiv.org/abs/2603.24913). arXiv:2603.24913, 2026.
 
 ## Citation
 
-If you use this repository, please cite the accompanying paper.
-
-GitHub citation metadata are provided in `CITATION.cff`.
+If you use this repository, please cite the accompanying ICLR 2027 paper. Citation metadata are available in [CITATION.cff](https://github.com/papridey/bayesian-matrix-weighted-graphs/blob/main/CITATION.cff).
 
 ## License
 
-Code authored for this repository is released under the MIT License.
-
-Third-party datasets and external software retain their own licenses and terms
-of use. The MIT License does not grant redistribution rights for TCGA,
-Meteostat, or other externally sourced data.
+Code authored for this repository is released under the [MIT License](https://github.com/papridey/bayesian-matrix-weighted-graphs/blob/main/LICENSE). Third-party datasets and software remain subject to their own licenses and distribution terms.
